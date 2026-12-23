@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-23T01:31:52.065Z",
+ "updatedAt": "2026-12-23T16:41:50.408Z",
  "games": [
+  {
+   "slug": "tarkam",
+   "name": "Tarkam: Antar Kampung",
+   "category": "Olahraga",
+   "image": "https://mainseru-id.pages.dev/images/games/tarkam.webp",
+   "addedAt": "2026-12-23T16:41:50.408Z",
+   "play": "https://tarkam.awtian.com/",
+   "developer": "",
+   "excerpt": "Tarkam adalah game sepak bola jalanan antar kampung dengan bola plastik dan gawang sandal. Bawa timmu…"
+  },
+  {
+   "slug": "volleyball-3d",
+   "name": "Volleyball 3D: Voli Pantai & Indoor",
+   "category": "Olahraga",
+   "image": "https://mainseru-id.pages.dev/images/games/volleyball-3d.webp",
+   "addedAt": "2026-12-23T16:41:50.408Z",
+   "play": "https://enyu913-3dvolleyball.static.hf.space/index.html",
+   "developer": "Enyu Chen",
+   "excerpt": "Volleyball 3D adalah game bola voli untuk browser HP dan PC. Main voli pantai 2 lawan 2 atau voli indoor 6…"
+  },
+  {
+   "slug": "nyelip",
+   "name": "NYELIP! Terobos Macet TB Simatupang",
+   "category": "Balapan",
+   "image": "https://mainseru-id.pages.dev/images/games/nyelip.webp",
+   "addedAt": "2026-12-23T16:41:50.408Z",
+   "play": "https://insyntive.com/tbsimatupang/",
+   "developer": "INSYNTIVE",
+   "excerpt": "NYELIP! adalah game motor 3D tentang menembus kemacetan TB Simatupang, Jakarta Selatan, di jam pulang kantor.…"
+  },
   {
    "slug": "wok-hei",
    "name": "Wok Hei: Night Market Kitchen",
@@ -110,6 +140,16 @@
    "play": "https://marsmen.my.id/play/",
    "developer": "IO Universe",
    "excerpt": "Marsmen adalah game membangun koloni di Mars bergaya pixel art. Mulai dengan lima orang dan satu kubah, olah…"
+  },
+  {
+   "slug": "mycitysim",
+   "name": "MYCitySim",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/mycitysim.webp",
+   "addedAt": "2026-12-23T16:41:50.408Z",
+   "play": "https://mycitysim.app/",
+   "developer": "",
+   "excerpt": "MYCitySim adalah game membangun kota bernuansa Malaysia. Mulai dari kampung kecil pada tahun 1980, bangun…"
   },
   {
    "slug": "checkout-kak",
