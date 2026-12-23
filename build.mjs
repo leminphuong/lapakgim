@@ -24,10 +24,13 @@ const tile = (g, o = {}) =>
 const post = (a) =>
   `<li><a class="post" href="/artikel/${a.slug}/">${cover(a.slug, a.title, a.image)}<time datetime="${e(a.date)}">${day(a.date)}</time><strong>${e(a.title)}</strong></a></li>`;
 
+const analytics = cfg.analyticsId ? `
+<script async src="https://www.googletagmanager.com/gtag/js?id=${cfg.analyticsId}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${cfg.analyticsId}');</script>` : '';
 function page({ path, title, desc, nav, body, canonical, image }) {
   const link = (h, t) => `<a href="${h}"${nav === h ? ' aria-current="page"' : ''}>${t}</a>`;
   return `<!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">${analytics}
 <title>${e(title)}</title><meta name="description" content="${e(desc)}">
 <link rel="canonical" href="${e(canonical || cfg.siteUrl + path)}"><meta name="theme-color" content="#15131c">
 <meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(desc)}"><meta property="og:type" content="website">${image ? `<meta property="og:image" content="${e(image)}">` : ''}
