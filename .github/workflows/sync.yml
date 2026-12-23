@@ -1,0 +1,25 @@
+name: Cap nhat moi gio
+on:
+  schedule:
+    - cron: '17 * * * *' # mỗi giờ, phút 17
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node sync.mjs
+      - name: Luu neu co thay doi
+        run: |
+          git diff --quiet -- data/content.json && exit 0
+          git config user.name "sync-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Cap nhat noi dung moi" -- data/content.json
+          git push

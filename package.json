@@ -1,0 +1,10 @@
+{
+  "name": "lapakgim",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "sync": "node sync.mjs",
+    "build": "node sync.mjs --soft && node build.mjs"
+  }
+}

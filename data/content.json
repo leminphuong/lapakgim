@@ -1,0 +1,363 @@
+{
+ "updatedAt": "2026-12-23T01:31:52.065Z",
+ "games": [
+  {
+   "slug": "wok-hei",
+   "name": "Wok Hei: Night Market Kitchen",
+   "category": "Memasak",
+   "image": "https://mainseru-id.pages.dev/images/games/wok-hei.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://doghousepixels.com/wokhei/",
+   "developer": "Jim Luong (Doghouse Pixels)",
+   "excerpt": "Wok Hei adalah game masak 3D bersuasana pasar malam Penang. Nyalakan kompor, tumis di wajan besar, lalu…"
+  },
+  {
+   "slug": "berkelana",
+   "name": "Berkelana",
+   "category": "Balapan",
+   "image": "https://mainseru-id.pages.dev/images/games/berkelana.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://kelana.ridhuandaud.my/",
+   "developer": "Ridhuan Daud",
+   "excerpt": "Berkelana adalah game menyetir 3D santai menyusuri jalan tol PLUS di Malaysia, dari Johor Bahru sampai Bukit…"
+  },
+  {
+   "slug": "warkop-simulator",
+   "name": "Warkop Simulator: Malam yang Berulang",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/warkop-simulator.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://warkopsimulator.pages.dev/",
+   "developer": "@ahmddzul",
+   "excerpt": "Warkop Simulator adalah game simulasi jaga warung kopi dengan cerita misteri. Setelah kehilangan pekerjaan…"
+  },
+  {
+   "slug": "kak-bukain",
+   "name": "Kak, Bukain",
+   "category": "Horor",
+   "image": "https://mainseru-id.pages.dev/images/games/kak-bukain.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://selepasgelap.pages.dev/kak-bukain/",
+   "developer": "Syech Pranata",
+   "excerpt": "Kak, Bukain adalah game horor interaktif berlatar rumah kos tua pada malam hujan, Oktober 2003. Suara adikmu…"
+  },
+  {
+   "slug": "jomskate-simulator",
+   "name": "Jomskate Simulator",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/jomskate-simulator.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://main.jomskate.xyz/",
+   "developer": "Jomskate",
+   "excerpt": "Jomskate Simulator adalah game skateboard 3D untuk PC dengan lokasi dari skatepark di Malaysia, seperti…"
+  },
+  {
+   "slug": "pawang-hajatan",
+   "name": "Pawang Hajatan: Wedding Organizer Simulator",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/pawang-hajatan.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://pawang-hajatan.online/",
+   "developer": "Pawang Hajatan",
+   "excerpt": "Pawang Hajatan adalah simulator wedding organizer bergaya pixel art. Rintis usaha WO dari ruko kecil, cari…"
+  },
+  {
+   "slug": "papi-kos-simulator",
+   "name": "Papi Kos Simulator",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/papi-kos-simulator.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://play.mahbar.id/papikos/",
+   "developer": "MAHBAR",
+   "excerpt": "Papi Kos Simulator adalah game juragan kos-kosan buatan MAHBAR. Mulai dari beberapa kamar kosong, terima…"
+  },
+  {
+   "slug": "kehidupan-wni",
+   "name": "Kehidupan WNI",
+   "category": "Asah Otak",
+   "image": "https://mainseru-id.pages.dev/images/games/kehidupan-wni.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://alvitheman.itch.io/kehidupan-wni",
+   "developer": "AlviTheMan",
+   "excerpt": "Kehidupan WNI adalah board game satire tentang bertahan hidup selama 12 bulan. Cari kerja dulu baru gajian,…"
+  },
+  {
+   "slug": "warung-madura-simulator",
+   "name": "Warung Madura Simulator",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/warung-madura-simulator.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://warung-madura-the-game.netlify.app/",
+   "developer": "Juragan Games",
+   "excerpt": "Warung Madura Simulator mengajakmu jadi juragan warung di Gang Bahagia dengan tampilan 3D. Layani pembeli,…"
+  },
+  {
+   "slug": "sppgame",
+   "name": "SPPGame: Simulasi Dapur SPPG",
+   "category": "Memasak",
+   "image": "https://mainseru-id.pages.dev/images/games/sppgame.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://dapursppgame.pages.dev/",
+   "developer": "SPPGame",
+   "excerpt": "SPPGame adalah game simulasi mengelola dapur SPPG. Ambil bahan dari area stok, masak di kompor, kemas, lalu…"
+  },
+  {
+   "slug": "marsmen",
+   "name": "Marsmen",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/marsmen.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://marsmen.my.id/play/",
+   "developer": "IO Universe",
+   "excerpt": "Marsmen adalah game membangun koloni di Mars bergaya pixel art. Mulai dengan lima orang dan satu kubah, olah…"
+  },
+  {
+   "slug": "checkout-kak",
+   "name": "Checkout Kak!",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/checkout-kak.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://checkoutkak.studios.ai.id/main/",
+   "developer": "Kelana Studio",
+   "excerpt": "Checkout Kak! adalah simulator live jualan buatan Kelana Studio. Jadi host dari kamar kos, sapa penonton,…"
+  },
+  {
+   "slug": "juragan-dapur-simulator",
+   "name": "Juragan Dapur Simulator",
+   "category": "Memasak",
+   "image": "https://mainseru-id.pages.dev/images/games/juragan-dapur-simulator.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://simulator.jentiskitchen.id/",
+   "developer": "Jenti's Kitchen",
+   "excerpt": "Juragan Dapur Simulator adalah game jualan daging marinasi dari rumah petak sampai jadi juragan. Siapkan…"
+  },
+  {
+   "slug": "chiron-igd-sim",
+   "name": "Chiron IGD Sim",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/chiron-igd-sim.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://igd-sim.my.id/",
+   "developer": "Tim Chiron",
+   "excerpt": "Chiron IGD Sim adalah simulasi kasus gawat darurat untuk latihan dokter umum, dokter internsip, dan mahasiswa…"
+  },
+  {
+   "slug": "bos-warung",
+   "name": "Bos Warung",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/bos-warung.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://boswarung.id/",
+   "developer": "Bos Warung",
+   "excerpt": "Bos Warung adalah game warung kelontong online yang tetangganya pemain asli. Pilih kavling di kota, kulakan…"
+  },
+  {
+   "slug": "spbu-simulator",
+   "name": "SPBU Simulator: Mulai dari Nol",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/spbu-simulator.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://app.spbusimulator.online/",
+   "developer": "Novasi Studio",
+   "excerpt": "SPBU Simulator adalah game mengelola pom bensin 3D dari satu pompa di jalur Pantura. Isi BBM sampai pas,…"
+  },
+  {
+   "slug": "perintis",
+   "name": "Perintis!",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/perintis.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://perintis.naracode.com/play",
+   "developer": "Naracode",
+   "excerpt": "Perintis! adalah simulasi bisnis dan pembangunan kota bergaya 2.5D. Bangun gerai pertamamu, rekrut karyawan,…"
+  },
+  {
+   "slug": "pakpres-simulator",
+   "name": "PAKPRES Simulator",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/pakpres-simulator.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://pakpres-simulator.pages.dev/",
+   "developer": "PAKPRES Simulator",
+   "excerpt": "PAKPRES Simulator adalah game membangun negara fiktif dari sebidang tanah kosong dan sepuluh perintis. Atur…"
+  },
+  {
+   "slug": "warung-life-simulator",
+   "name": "Warung Life Simulator",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/warung-life-simulator.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://play.google.com/store/apps/details?id=com.neopawstudio.warunglife",
+   "developer": "NeoPaw Studio",
+   "excerpt": "Warung Life Simulator bercerita tentang Pak Misran, pemilik warung kecil di sebuah kampung di Cianjur yang…"
+  },
+  {
+   "slug": "warteg-simulator",
+   "name": "Warteg Simulator",
+   "category": "Memasak",
+   "image": "https://mainseru-id.pages.dev/images/games/warteg-simulator.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://play.google.com/store/apps/details?id=com.wartegsim.perlium",
+   "developer": "Perlium Developer",
+   "excerpt": "Warteg Simulator adalah game Android santai tentang mengelola warteg di suasana kampung. Tata etalase lauk,…"
+  },
+  {
+   "slug": "tanggal-tua",
+   "name": "Tanggal Tua: Pejuang Gajian",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/tanggal-tua.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://tanggaltua.id/",
+   "developer": "KAS Studio",
+   "excerpt": "Tanggal Tua: Pejuang Gajian adalah game simulasi anak kos untuk Android dan iOS. Bertahan 11 hari sampai…"
+  },
+  {
+   "slug": "orang-susah-simulator",
+   "name": "Orang Susah Simulator | WNI",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/orang-susah-simulator.webp",
+   "addedAt": "2026-12-01T00:00:00.000Z",
+   "play": "https://play.google.com/store/apps/details?id=com.RioGames.OrangSusahSimulatorIndonesia",
+   "developer": "RioGames",
+   "excerpt": "Orang Susah Simulator adalah game Android tentang berjuang dari nol dengan uang terbatas dan utang. Kumpulkan…"
+  }
+ ],
+ "articles": [
+  {
+   "slug": "daftar-pemenang-the-game-awards-2026",
+   "title": "Pemenang The Game Awards 2026: GTA VI Jadi GOTY",
+   "date": "2026-12-11T02:40:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/daftar-pemenang-the-game-awards-2026.jpg",
+   "excerpt": "Daftar lengkap pemenang The Game Awards 2026: GTA VI jadi Game of the Year dengan 7 penghargaan. Cek semua…",
+   "lastmod": "2026-12-11T02:40:00.000Z"
+  },
+  {
+   "slug": "bakso-simulator-2-review-game",
+   "title": "Review Bakso Simulator 2: Bangun Kerajaan Bakso Sendiri",
+   "date": "2026-12-10T02:40:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/bakso-simulator-2-review-game.jpg",
+   "excerpt": "Review Bakso Simulator 2 dari Akhir Pekan Studio. Kelola restoran bakso, rekrut karyawan, buka resep baru,…",
+   "lastmod": "2026-12-10T02:40:00.000Z"
+  },
+  {
+   "slug": "game-indonesia-viral-desember-2026",
+   "title": "9 Game Indonesia Viral Desember 2026, Wajib Dicoba!",
+   "date": "2026-12-10T02:30:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/game-indonesia-viral-desember-2026-ai.jpg",
+   "excerpt": "Temukan 9 game Indonesia viral Desember 2026, mulai dari Warung Life, Putri Kos, Pawang Hajatan hingga game…",
+   "lastmod": "2026-12-10T02:30:00.000Z"
+  },
+  {
+   "slug": "asphalt-legends-dihapus-indonesia",
+   "title": "Asphalt Legends Dihapus di Indonesia, Ini Penjelasannya",
+   "date": "2026-12-10T02:20:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/asphalt-legends-dihapus-indonesia-ai.jpg",
+   "excerpt": "Asphalt Legends tidak bisa diunduh di Indonesia sejak 1 Desember 2026. Simak penjelasan Gameloft, tanggapan…",
+   "lastmod": "2026-12-10T02:20:00.000Z"
+  },
+  {
+   "slug": "anak-rantau-game-life-simulator",
+   "title": "Anak Rantau: Game Life Simulator Indonesia yang Dinantikan",
+   "date": "2026-12-09T04:20:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/anak-rantau-game-life-simulator-ai.jpg",
+   "excerpt": "Mengenal Anak Rantau, proyek game life simulator bertema kehidupan perantauan Indonesia. Simak konsep cerita,…",
+   "lastmod": "2026-12-09T04:20:00.000Z"
+  },
+  {
+   "slug": "kuloniku-bowl-up-nintendo-switch-review",
+   "title": "KuloNiku: Bowl Up! Game Bakso Indonesia Hadir di Switch",
+   "date": "2026-12-09T03:50:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/kuloniku-bowl-up-nintendo-switch-review-ai.jpg",
+   "excerpt": "KuloNiku: Bowl Up! dari Gambir Studio hadir di Nintendo Switch dan Switch 2. Simak gameplay memasak bakso,…",
+   "lastmod": "2026-12-09T03:50:00.000Z"
+  },
+  {
+   "slug": "gta-6-pc-kapan-rilis",
+   "title": "GTA 6 PC Kapan Rilis? Take-Two Beri Petunjuk Baru",
+   "date": "2026-12-08T02:10:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/gta-6-pc-kapan-rilis.jpg",
+   "excerpt": "Kapan GTA 6 rilis di PC? Simak petunjuk terbaru Take-Two pada Desember 2026, status resmi Rockstar Games,…",
+   "lastmod": "2026-12-08T02:10:00.000Z"
+  },
+  {
+   "slug": "gta-vi-sudah-rilis",
+   "title": "GTA VI Sudah Rilis: Platform dan Cara Main GTA 6",
+   "date": "2026-12-05T04:20:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/gta-vi-sudah-rilis.jpg",
+   "excerpt": "GTA VI resmi dirilis 19 November 2026. Kenali karakter, dunia Vice City, platform resmi, dan cara membeli GTA…",
+   "lastmod": "2026-12-05T04:20:00.000Z"
+  },
+  {
+   "slug": "papi-kos-simulator-main-di-browser",
+   "title": "Papi Kos Simulator: Cara Main Game Kos di Browser HP dan PC",
+   "date": "2026-12-04T01:25:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/papi-kos-simulator-main-di-browser.jpg",
+   "excerpt": "Cara main Papi Kos Simulator (Papikos) dari MAHBAR di browser HP dan PC: link resmi, syarat perangkat, versi…",
+   "lastmod": "2026-12-04T01:25:00.000Z"
+  },
+  {
+   "slug": "cozy-kost-game-kos-buatan-indonesia",
+   "title": "Cozy Kost, Game Kos Buatan Indonesia yang Penuh Drama Lokal",
+   "date": "2026-12-04T01:20:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/cozy-kost-game-kos-buatan-indonesia.jpg",
+   "excerpt": "Mengenal Cozy Kost, game kos buatan KelolaPro dari Palangka Raya: cerita Maryam, penghuni khas Indonesia,…",
+   "lastmod": "2026-12-04T01:20:00.000Z"
+  },
+  {
+   "slug": "mystery-dumpling-unbox-asmr-review",
+   "title": "Review Mystery Dumpling: Unbox ASMR, Game Unboxing Viral",
+   "date": "2026-12-03T06:30:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/mystery-dumpling-unbox-asmr-review-game.jpg",
+   "excerpt": "Review Mystery Dumpling: Unbox ASMR, game unboxing dumpling viral di Play Store Indonesia. Cara main, tingkat…",
+   "lastmod": "2026-12-03T06:30:00.000Z"
+  },
+  {
+   "slug": "pemenang-google-play-best-of-2026-indonesia",
+   "title": "Pemenang Google Play Best of 2026 Indonesia: Daftar Game",
+   "date": "2026-12-03T06:00:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/pemenang-google-play-best-of-2026-indonesia-game.jpg",
+   "excerpt": "Daftar pemenang game Google Play Best of 2026 Indonesia: Arknights Endfield borong dua gelar, Tukang Sate VS…",
+   "lastmod": "2026-12-03T06:00:00.000Z"
+  },
+  {
+   "slug": "tukang-sate-vs-ojol-rush-review",
+   "title": "Review Tukang Sate VS Ojol Rush: Game Lokal Terbaik 2026",
+   "date": "2026-12-02T12:00:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/tukang-sate-vs-ojol-rush-review-game.jpg",
+   "excerpt": "Tukang Sate VS Ojol Rush menang Best Made in Indonesia di Google Play 2026. Cek cara main, fitur, kelebihan,…",
+   "lastmod": "2026-12-02T12:00:00.000Z"
+  },
+  {
+   "slug": "bus-simulator-indonesia-bussid-review",
+   "title": "Review BUSSID 2026: Update v4.7.1, Fitur, Mod & Tips",
+   "date": "2026-12-02T11:00:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/bus-simulator-indonesia-bussid-review-game.jpg",
+   "excerpt": "Review lengkap Bus Simulator Indonesia (BUSSID) akhir 2026: isi update v4.7.1, fitur konvoi online, cara…",
+   "lastmod": "2026-12-02T11:00:00.000Z"
+  },
+  {
+   "slug": "theotown-game-simulasi-kota-viral-indonesia",
+   "title": "Review TheoTown: Game Bangun Kota yang Viral di Indonesia",
+   "date": "2026-12-02T10:00:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/theotown-game-simulasi-kota-viral-indonesia-game.jpg",
+   "excerpt": "TheoTown mendadak viral di Indonesia pada 2026. Simak review gameplay, fitur plugin, alasan viralnya, dan…",
+   "lastmod": "2026-12-02T10:00:00.000Z"
+  },
+  {
+   "slug": "block-blast-tips-skor-tinggi",
+   "title": "Review Block Blast & 9 Tips Skor Tinggi yang Ampuh",
+   "date": "2026-12-02T09:00:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/block-blast-tips-skor-tinggi-game.jpg",
+   "excerpt": "Block Blast jadi salah satu game puzzle paling populer di Indonesia. Simak review gameplay, kelebihan dan…",
+   "lastmod": "2026-12-02T09:00:00.000Z"
+  },
+  {
+   "slug": "game-html5-simulator-jualan-tanpa-download",
+   "title": "Game HTML5 Simulator Jualan Tanpa Download, Langsung Main",
+   "date": "2026-12-02T08:00:00.000Z",
+   "image": "https://mainseru-id.pages.dev/images/posts/game-html5-simulator-jualan-tanpa-download-v2.jpg",
+   "excerpt": "Suka game jualan tapi memori HP penuh? Ini review game HTML5 simulator jualan gratis di browser: kuliner,…",
+   "lastmod": "2026-12-22T13:30:00.000Z"
+  }
+ ]
+}
