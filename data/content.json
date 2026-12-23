@@ -1,6 +1,116 @@
 {
- "updatedAt": "2026-12-23T16:41:50.408Z",
+ "updatedAt": "2026-12-23T21:57:34.249Z",
  "games": [
+  {
+   "slug": "jom-niaga",
+   "name": "Jom Niaga! Pasar Malam Simulator",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/jom-niaga.webp",
+   "addedAt": "2026-12-23T21:57:34.249Z",
+   "play": "https://qiemx.github.io/jom-niaga/",
+   "developer": "",
+   "excerpt": "Jom Niaga! adalah game 3D tentang berjualan di pasar malam Malaysia, dilihat langsung dari balik gerai. Pilih…"
+  },
+  {
+   "slug": "chef-kereta-indonesia",
+   "name": "Chef Kereta Indonesia",
+   "category": "Memasak",
+   "image": "https://mainseru-id.pages.dev/images/games/chef-kereta-indonesia.webp",
+   "addedAt": "2026-12-23T21:57:34.249Z",
+   "play": "https://chefkereta.ygtechdev.my.id/",
+   "developer": "",
+   "excerpt": "Chef Kereta Indonesia adalah game masak cepat di dapur gerbong kereta. Siapkan nasi goreng, bakso, sate ayam,…"
+  },
+  {
+   "slug": "roti-bakar-empire",
+   "name": "Roti Bakar Empire",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/roti-bakar-empire.webp",
+   "addedAt": "2026-12-23T21:57:34.249Z",
+   "play": "https://roti-bakar-empire.pages.dev/",
+   "developer": "",
+   "excerpt": "Roti Bakar Empire adalah game simulasi bisnis tentang membesarkan gerobak roti bakar di Palembang. Atur stok…"
+  },
+  {
+   "slug": "kopi-senja-3d",
+   "name": "Kopi Senja 3D",
+   "category": "Simulasi",
+   "image": "https://mainseru-id.pages.dev/images/games/kopi-senja-3d.webp",
+   "addedAt": "2026-12-23T21:57:34.249Z",
+   "play": "https://kedaikopisenja.pages.dev/",
+   "developer": "",
+   "excerpt": "Kopi Senja 3D adalah game barista dengan sudut pandang orang pertama. Baca pesanan pelanggan, siapkan…"
+  },
+  {
+   "slug": "kucing-liar",
+   "name": "Kucing Liar: Cari Rumah",
+   "category": "Aksi",
+   "image": "https://mainseru-id.pages.dev/images/games/kucing-liar.webp",
+   "addedAt": "2026-12-23T21:57:34.249Z",
+   "play": "https://kucing-liar-id.pages.dev/",
+   "developer": "",
+   "excerpt": "Kucing Liar adalah game petualangan piksel tentang kucing jalanan yang tinggal di kardus. Jelajahi gang, cari…"
+  },
+  {
+   "slug": "tangled-paws",
+   "name": "Tangled Paws",
+   "category": "Aksi",
+   "image": "https://mainseru-id.pages.dev/images/games/tangled-paws.webp",
+   "addedAt": "2026-12-23T21:57:34.249Z",
+   "play": "https://tangled-paws.pages.dev/",
+   "developer": "",
+   "excerpt": "Tangled Paws adalah game platformer santai tentang dua kucing yang terikat satu benang wol. Kerja sama mereka…"
+  },
+  {
+   "slug": "jangan-disambung",
+   "name": "Jangan Disambung",
+   "category": "Horor",
+   "image": "https://mainseru-id.pages.dev/images/games/jangan-disambung.webp",
+   "addedAt": "2026-12-23T21:57:34.249Z",
+   "play": "https://selepasgelap.pages.dev/jangan-disambung/",
+   "developer": "",
+   "excerpt": "Jangan Disambung adalah game horor 3D berlatar sentral telepon tahun 1984, bab ketiga dari seri Selepas…"
+  },
+  {
+   "slug": "peran-pengganti",
+   "name": "Peran Pengganti",
+   "category": "Horor",
+   "image": "https://mainseru-id.pages.dev/images/games/peran-pengganti.webp",
+   "addedAt": "2026-12-23T21:57:34.249Z",
+   "play": "https://selepasgelap.pages.dev/peran-pengganti/",
+   "developer": "",
+   "excerpt": "Peran Pengganti adalah game horor teka-teki 3D di balik panggung Teater Orpheus, kisah kedua dari seri…"
+  },
+  {
+   "slug": "jaga-malam",
+   "name": "Jaga Malam",
+   "category": "Horor",
+   "image": "https://mainseru-id.pages.dev/images/games/jaga-malam.webp",
+   "addedAt": "2026-12-23T21:57:34.249Z",
+   "play": "https://jagamalam-id.pages.dev/",
+   "developer": "",
+   "excerpt": "Jaga Malam adalah game horor bertahan hidup lewat aplikasi rumah pintar. Terjebak hujan badai, kamu memantau…"
+  },
+  {
+   "slug": "rumah-terakhir",
+   "name": "Rumah Terakhir",
+   "category": "Horor",
+   "image": "https://mainseru-id.pages.dev/images/games/rumah-terakhir.webp",
+   "addedAt": "2026-12-23T21:57:34.249Z",
+   "play": "https://rumah-terakhir.pages.dev/",
+   "developer": "",
+   "excerpt": "Rumah Terakhir adalah game horor misteri bergaya point and click. Hujan turun tiga malam tanpa henti, dan…"
+  },
+  {
+   "slug": "dugdug-nusantara",
+   "name": "DugDug Nusantara",
+   "category": "Memasak",
+   "image": "https://mainseru-id.pages.dev/images/games/dugdug-nusantara.webp",
+   "addedAt": "2026-12-23T21:57:34.249Z",
+   "play": "https://dugdug-nusantara.pages.dev/",
+   "developer": "",
+   "excerpt": "DugDug Nusantara adalah game masak 3D di gerobak kaki lima dengan 162 resep dari berbagai daerah di…"
+  },
   {
    "slug": "tarkam",
    "name": "Tarkam: Antar Kampung",
