@@ -18,8 +18,9 @@ jobs:
       - run: node sync.mjs
       - name: Luu neu co thay doi
         run: |
-          git diff --quiet -- data/content.json && exit 0
+          git add data/content.json static/img
+          git diff --cached --quiet && exit 0
           git config user.name "sync-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Cap nhat noi dung moi" -- data/content.json
+          git commit -m "Cap nhat noi dung moi"
           git push

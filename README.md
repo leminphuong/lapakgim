@@ -1,6 +1,6 @@
 # Simulator
 
-Site tĩnh tổng hợp game và bài viết mới từ MainSeru. Không có trang quản trị, không cần API key.
+Site tĩnh tổng hợp game và bài viết mới. Không có trang quản trị, không cần API key.
 Mỗi giờ GitHub Actions kiểm tra nguồn. Có gì mới thì lưu vào repo và Cloudflare Pages tự deploy lại.
 
 ## Đưa lên .pages.dev (làm một lần)
@@ -21,5 +21,6 @@ Nếu tên `simulator-id` đã có người dùng, chọn tên khác rồi sửa
 
 - Lịch chạy của GitHub có thể trễ vài phút tới vài chục phút.
 - Nếu nguồn đổi cấu trúc, bộ đồng bộ báo lỗi trong tab Actions và giữ nguyên dữ liệu cũ.
+- Ảnh được chép về `static/img`. Lấy lại toàn bộ mô tả: `node sync.mjs --full`.
 - Đổi tên và mô tả: `config.mjs`. Đổi màu: đầu file `static/style.css`.
 - Chạy thử trên máy (Node 20 trở lên): `npm run build`, rồi `npx serve dist`.
