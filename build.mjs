@@ -1,5 +1,5 @@
 // Dựng site tĩnh. "node build.mjs" dựng bản Indonesia vào dist/ từ data/content.json (tự đồng bộ)
-// và data/own.json (game tự thêm). "node build.mjs tw|th|jp" dựng nước khác vào dist-<mã>/ từ data/<mã>.json.
+// và data/own.json, data/own-articles.json (game và bài tự thêm, bộ đồng bộ không ghi đè). "node build.mjs tw|th|jp" dựng nước khác vào dist-<mã>/ từ data/<mã>.json.
 import { readFile, writeFile, appendFile, mkdir, rm, cp } from 'node:fs/promises';
 import indonesia, { sites } from './config.mjs';
 import locales from './locales.mjs';
@@ -14,9 +14,15 @@ const root = new URL('./', import.meta.url);
 const read = async (f) => JSON.parse(await readFile(new URL(f, root), 'utf8'));
 const { updatedAt, games: synced, articles: posts } = await read(site === 'id' ? 'data/content.json' : `data/${site}.json`);
 const own = site === 'id' ? await read('data/own.json') : [];
+const ownPosts = site === 'id' ? await read('data/own-articles.json') : [];
 const games = [...own, ...synced.filter((g) => !own.some((o) => o.slug === g.slug))];
+const gameUrl = (g) => `/game/${g.slug}/`;
 // Bài không có ảnh thì dùng ảnh của game đầu tiên được dẫn link trong bài.
-const articles = posts.map((a) => ({ ...a, image: a.image || games.find((g) => g.image && a.links?.some((l) => l.url === g.play))?.image }));
+const articles = [...ownPosts, ...posts.filter((a) => !ownPosts.some((o) => o.slug === a.slug))]
+  .map((a) => ({ ...a, image: a.image || games.find((g) => g.image && a.links?.some((l) => l.url === g.play || l.url === gameUrl(g)))?.image }))
+  .sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
+// "## " và "### " ở đầu đoạn là tiêu đề phụ.
+const para = (p) => { const [, h, x] = p.match(/^(##|###) (.+)$/) ?? []; return h ? `<h${h.length}>${e(x)}</h${h.length}>` : `<p>${e(p)}</p>`; };
 const out = new URL(site === 'id' ? 'dist/' : `dist-${site}/`, root);
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
@@ -85,13 +91,14 @@ await write({
   body: `<section class="wrap prose"><h1>${t(L.aboutTitle)}</h1>${L.aboutText.map((p) => `<p>${t(p)}</p>`).join('')}</section>`,
 });
 for (const g of games) {
+  const about = (a) => a.links?.some((l) => l.url === gameUrl(g)); // bài viết về chính game này lên trước
   const same = [...games.filter((x) => x !== g && x.category === g.category), ...games.filter((x) => x.category !== g.category)].slice(0, 8);
   await write({
     path: `/game/${g.slug}/`, nav: '/#game', title: `${g.name} | ${cfg.name}`, desc: g.excerpt || t(L.gameDesc, { name: g.name, cat: g.category.toLowerCase() }), image: g.image,
     body: `<div class="wrap layout"><div>${crumb([g.category, `/?k=${encodeURIComponent(g.category)}`], [g.name])}
 <div class="stage"><div>${cover(g.slug, g.name, g.image, true)}${g.play ? `<a class="btn" href="${e(g.play)}" target="_blank" rel="noopener">${L.play}</a><p>${t(L.opens, { host: e(new URL(g.play).host) })}</p>` : ''}</div><strong>${e(g.name)}</strong></div>
-<div class="info"><h1>${e(g.name)}</h1>${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.about ? `<p>${e(g.about)}</p>` : ''}${g.how ? `<h2>${L.how}</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${g.developer ? `<h2>${L.maker}</h2><p>${t(L.madeBy, { dev: e(g.developer) })}</p>` : ''}</div>
-<h2>${L.readAlso}</h2><ul class="posts">${articles.slice(0, 2).map(post).join('')}</ul></div>
+<div class="info"><h1>${e(g.name)}</h1>${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.about ? g.about.split('\n\n').map((p) => `<p>${e(p)}</p>`).join('') : ''}${g.how ? `<h2>${L.how}</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${g.developer ? `<h2>${L.maker}</h2><p>${t(L.madeBy, { dev: e(g.developer) })}</p>` : ''}</div>
+<h2>${L.readAlso}</h2><ul class="posts">${[...articles.filter(about), ...articles.filter((a) => !about(a))].slice(0, 2).map(post).join('')}</ul></div>
 <aside><h2>${L.similar}</h2><ul class="side">${same.map((x) => tile(x)).join('')}</ul></aside></div>`,
   });
 }
@@ -99,7 +106,7 @@ for (const g of games) {
 for (const a of articles) {
   await write({
     path: `${L.article}${a.slug}/`, nav: L.article, title: `${a.title} | ${cfg.name}`, desc: a.excerpt, image: a.image,
-    body: `<article class="wrap article">${crumb([L.articles, L.article], [a.title])}<h1>${e(a.title)}</h1><time datetime="${e(a.date)}">${day(a.date)}</time>${a.image ? cover(a.slug, a.title, a.image, true) : ''}${a.excerpt ? `<p class="lead">${e(a.excerpt)}</p>` : ''}${(a.body ?? []).map((p) => `<p>${e(p)}</p>`).join('')}${a.links?.length ? `<h2>${L.links}</h2><ul class="links">${a.links.map((l) => `<li><a href="${e(l.url)}" target="_blank" rel="noopener">${e(l.text)}</a></li>`).join('')}</ul>` : ''}<a class="btn plain" href="/#game">${L.seeGames}</a></article>
+    body: `<article class="wrap article">${crumb([L.articles, L.article], [a.title])}<h1>${e(a.title)}</h1><time datetime="${e(a.date)}">${day(a.date)}</time>${a.image ? cover(a.slug, a.title, a.image, true) : ''}${a.excerpt ? `<p class="lead">${e(a.excerpt)}</p>` : ''}${(a.body ?? []).map(para).join('')}${a.links?.length ? `<h2>${L.links}</h2><ul class="links">${a.links.map((l) => `<li><a href="${e(l.url)}"${l.url.startsWith('/') ? '' : ' target="_blank" rel="noopener"'}>${e(l.text)}</a></li>`).join('')}</ul>` : ''}<a class="btn plain" href="/#game">${L.seeGames}</a></article>
 <section class="wrap"><div class="head"><h2>${L.otherArticles}</h2><a href="${L.article}">${L.allArticles}</a></div><ul class="posts">${articles.filter((x) => x !== a).slice(0, 3).map(post).join('')}</ul></section>`,
   });
 }
