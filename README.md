@@ -17,6 +17,20 @@ Mỗi giờ GitHub Actions kiểm tra nguồn. Có gì mới thì lưu vào repo
 
 Nếu tên `simulator-id` đã có người dùng, chọn tên khác rồi sửa `siteUrl` trong `config.mjs`.
 
+## Trang cho nước khác
+
+Cùng một mã nguồn dựng thêm ba trang. Nội dung các trang này nhập tay, không có bộ đồng bộ hằng giờ.
+
+| Nước | Dữ liệu | Lệnh dựng | Thư mục ra |
+|---|---|---|---|
+| Đài Loan | `data/tw.json` | `npm run build:tw` | `dist-tw` |
+| Thái Lan | `data/th.json` | `npm run build:th` | `dist-th` |
+| Nhật Bản | `data/jp.json` | `npm run build:jp` | `dist-jp` |
+
+- Tên, địa chỉ và mã Google Analytics của từng trang: phần `sites` trong `config.mjs`.
+- Chữ trên giao diện: `locales.mjs`.
+- Thêm nước: thêm một mục ở cả hai file trên và một file `data/<mã>.json`.
+
 ## Ghi chú
 
 - Lịch chạy của GitHub có thể trễ vài phút tới vài chục phút.

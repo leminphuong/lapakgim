@@ -5,6 +5,9 @@
   "engines": { "node": ">=20" },
   "scripts": {
     "sync": "node sync.mjs",
-    "build": "node sync.mjs --soft && node build.mjs"
+    "build": "node sync.mjs --soft && node build.mjs",
+    "build:tw": "node build.mjs tw",
+    "build:th": "node build.mjs th",
+    "build:jp": "node build.mjs jp"
   }
 }

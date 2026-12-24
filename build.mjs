@@ -1,30 +1,41 @@
-// Dựng site tĩnh vào dist/ từ data/content.json (tự đồng bộ) và data/own.json (game tự thêm).
-import { readFile, writeFile, mkdir, rm, cp } from 'node:fs/promises';
-import cfg from './config.mjs';
+// Dựng site tĩnh. "node build.mjs" dựng bản Indonesia vào dist/ từ data/content.json (tự đồng bộ)
+// và data/own.json (game tự thêm). "node build.mjs tw|th|jp" dựng nước khác vào dist-<mã>/ từ data/<mã>.json.
+import { readFile, writeFile, appendFile, mkdir, rm, cp } from 'node:fs/promises';
+import indonesia, { sites } from './config.mjs';
+import locales from './locales.mjs';
+
+const site = process.argv[2] ?? 'id';
+const cfg = site === 'id' ? indonesia : sites[site];
+if (!cfg) throw new Error(`Không có site "${site}". Chọn: id, ${Object.keys(sites).join(', ')}`);
+const L = locales[site];
+const t = (s, v) => s.replace(/\{(\w+)\}/g, (m, k) => (k === 'name' ? v?.name ?? cfg.name : v?.[k] ?? m));
 
 const root = new URL('./', import.meta.url);
 const read = async (f) => JSON.parse(await readFile(new URL(f, root), 'utf8'));
-const { updatedAt, games: synced, articles } = await read('data/content.json');
-const own = await read('data/own.json');
+const { updatedAt, games: synced, articles: posts } = await read(site === 'id' ? 'data/content.json' : `data/${site}.json`);
+const own = site === 'id' ? await read('data/own.json') : [];
 const games = [...own, ...synced.filter((g) => !own.some((o) => o.slug === g.slug))];
-const out = new URL('dist/', root);
+// Bài không có ảnh thì dùng ảnh của game đầu tiên được dẫn link trong bài.
+const articles = posts.map((a) => ({ ...a, image: a.image || games.find((g) => g.image && a.links?.some((l) => l.url === g.play))?.image }));
+const out = new URL(site === 'id' ? 'dist/' : `dist-${site}/`, root);
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
-await cp(new URL('static/', root), out, { recursive: true });
+await cp(new URL('static/', root), out, { recursive: true, filter: (f) => site === 'id' || !/[\\/]static[\\/]img$/.test(f) });
+if (L.css) await appendFile(new URL('style.css', out), `:root{--font:"Plus Jakarta Sans","${L.font}",system-ui,sans-serif}${L.css}\n`);
 
 const e = (s = '') => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-const day = (d) => (Number.isNaN(Date.parse(d)) ? '' : new Date(d).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' }));
+const day = (d) => (Number.isNaN(Date.parse(d)) ? '' : new Date(d).toLocaleDateString(L.date, { day: 'numeric', month: 'long', year: 'numeric', timeZone: L.zone }));
 const hue = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
-const crumb = (...x) => `<nav class="crumb" aria-label="Breadcrumb"><a href="/">Beranda</a>${x.map(([t, h]) => ` › ${h ? `<a href="${e(h)}">${e(t)}</a>` : `<span aria-current="page">${e(t)}</span>`}`).join('')}</nav>`;
+const crumb = (...x) => `<nav class="crumb" aria-label="Breadcrumb"><a href="/">${L.home}</a>${x.map(([t, h]) => ` › ${h ? `<a href="${e(h)}">${e(t)}</a>` : `<span aria-current="page">${e(t)}</span>`}`).join('')}</nav>`;
 const cats = [...new Set([...synced, ...own].map((g) => g.category))];
 const fresh = (g) => Date.now() - Date.parse(g.addedAt) < 14 * 864e5;
 
 const cover = (slug, label, image, eager) =>
   `<span class="cover" style="--h:${hue(slug)}"><b aria-hidden="true">${e(label)}</b>${image ? `<img src="${e(image)}" alt="" ${eager ? '' : 'loading="lazy" '}decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</span>`;
 const tile = (g, o = {}) =>
-  `<li data-cat="${e(g.category)}" data-name="${e(g.name.toLowerCase())}"><a class="tile" href="/game/${g.slug}/">${cover(g.slug, g.name, g.image, o.eager)}${o.badge && fresh(g) ? '<i class="new">Baru</i>' : ''}<strong>${e(g.name)}</strong><small>${e(g.category)}</small></a></li>`;
+  `<li data-cat="${e(g.category)}" data-name="${e(g.name.toLowerCase())}"><a class="tile" href="/game/${g.slug}/">${cover(g.slug, g.name, g.image, o.eager)}${o.badge && fresh(g) ? '<i class="new">${L.fresh}</i>' : ''}<strong>${e(g.name)}</strong><small>${e(g.category)}</small></a></li>`;
 const post = (a) =>
-  `<li><a class="post" href="/artikel/${a.slug}/">${cover(a.slug, a.title, a.image)}<time datetime="${e(a.date)}">${day(a.date)}</time><strong>${e(a.title)}</strong></a></li>`;
+  `<li><a class="post" href="${L.article}${a.slug}/">${cover(a.slug, a.title, a.image)}<time datetime="${e(a.date)}">${day(a.date)}</time><strong>${e(a.title)}</strong></a></li>`;
 
 const analytics = cfg.analyticsId ? `
 <script async src="https://www.googletagmanager.com/gtag/js?id=${cfg.analyticsId}"></script>
@@ -32,20 +43,20 @@ const analytics = cfg.analyticsId ? `
 function page({ path, title, desc, nav, body, image }) {
   const link = (h, t) => `<a href="${h}"${nav === h ? ' aria-current="page"' : ''}>${t}</a>`;
   return `<!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">${analytics}
+<html lang="${L.lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">${analytics}
 <title>${e(title)}</title><meta name="description" content="${e(desc)}">
 <link rel="canonical" href="${e(cfg.siteUrl + path)}"><meta name="theme-color" content="#15131c">
-<meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(desc)}"><meta property="og:type" content="website">${image ? `<meta property="og:image" content="${e(cfg.siteUrl + image)}">` : ''}
-<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&display=swap"><link rel="stylesheet" href="/style.css"></head>
-<body><a class="skip" href="#isi">Lompat ke konten</a>
+<meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(desc)}"><meta property="og:type" content="website">${image ? `<meta property="og:image" content="${e(new URL(image, cfg.siteUrl).href)}">` : ''}
+<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800${L.font ? `&family=${L.font.replaceAll(' ', '+')}:wght@400..800` : ''}&display=swap"><link rel="stylesheet" href="/style.css"></head>
+<body><a class="skip" href="#isi">${L.skip}</a>
 <header><div class="wrap bar"><a class="brand" href="/"><img src="/icon.svg" width="36" height="36" alt=""><span>${cfg.name}<small>${cfg.tagline}</small></span></a>
-<form action="/" role="search"><input type="search" name="q" placeholder="Cari game…" aria-label="Cari game"></form>
-<nav class="main" aria-label="Utama">${link('/', 'Beranda')}${link('/#game', 'Game')}${link('/artikel/', 'Artikel')}${link('/tentang/', 'Tentang')}</nav></div></header>
+<form action="/" role="search"><input type="search" name="q" placeholder="${L.search}…" aria-label="${L.search}"></form>
+<nav class="main" aria-label="${L.nav}">${link('/', L.home)}${link('/#game', L.games)}${link(L.article, L.articles)}${link(L.about, L.aboutNav)}</nav></div></header>
 <main id="isi">${body}</main>
-<footer><div class="wrap"><div class="cols"><div><h2>${cfg.name}</h2><p>${cfg.name} merangkum game browser, game simulator, dan artikel game Indonesia di satu tempat.</p></div>
-<div><h2>Game</h2><ul>${cats.map((c) => `<li><a href="/?k=${encodeURIComponent(c)}">${e(c)}</a></li>`).join('')}</ul></div>
-<div><h2>Info</h2><ul><li><a href="/artikel/">Semua artikel</a></li><li><a href="/tentang/">Tentang</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div>
-<p class="copy">Diperbarui ${day(updatedAt)}. Semua merek dagang dan nama game adalah milik pemiliknya masing-masing.</p></div></footer>
+<footer><div class="wrap"><div class="cols"><div><h2>${cfg.name}</h2><p>${t(L.footer)}</p></div>
+<div><h2>${L.games}</h2><ul>${cats.map((c) => `<li><a href="/?k=${encodeURIComponent(c)}">${e(c)}</a></li>`).join('')}</ul></div>
+<div><h2>${L.info}</h2><ul><li><a href="${L.article}">${L.allArticles}</a></li><li><a href="${L.about}">${L.aboutNav}</a></li><li><a href="/sitemap.xml">${L.sitemap}</a></li></ul></div></div>
+<p class="copy">${t(L.copy, { date: day(updatedAt) })}</p></div></footer>
 <script src="/app.js" defer></script></body></html>`;
 }
 const urls = [];
@@ -58,41 +69,41 @@ async function write(p) {
 
 await write({
   path: '/', nav: '/', title: `${cfg.name} | ${cfg.tagline}`,
-  desc: `${games.length} game browser dan simulator Indonesia, plus berita game terbaru.`,
-  body: `<section class="hero"><div class="wrap"><div class="txt"><h1>Mau main apa hari ini?</h1><p>Game browser dan simulator buatan Indonesia, langsung dari situs pembuatnya. Ada artikel terbarunya juga.</p>${games[0] ? `<a class="btn" href="/game/${games[0].slug}/">Main ${e(games[0].name)}</a>` : ''}</div><ul>${games.slice(0, 4).map((g) => tile(g, { eager: true })).join('')}</ul></div></section>
-<section class="wrap" id="game"><div class="head"><h2>Semua game</h2><span id="count" aria-live="polite">${games.length} game</span></div>
-<div class="chips" role="group" aria-label="Kategori"><button aria-pressed="true" data-f="">Semua</button>${cats.map((c) => `<button aria-pressed="false" data-f="${e(c)}">${e(c)}</button>`).join('')}</div>
-<ul class="grid" id="grid">${games.map((g) => tile(g, { badge: true })).join('')}</ul><p id="none" hidden>Tidak ada game yang cocok. Coba kata lain atau pilih Semua.</p></section>
-<section class="wrap"><div class="head"><h2>Artikel terbaru</h2><a href="/artikel/">Semua artikel</a></div><ul class="posts">${articles.slice(0, 3).map(post).join('')}</ul></section>`,
+  desc: t(L.homeDesc, { n: games.length }),
+  body: `<section class="hero"><div class="wrap"><div class="txt"><h1>${L.hero}</h1><p>${L.heroText}</p>${games[0] ? `<a class="btn" href="/game/${games[0].slug}/">${e(t(L.heroPlay, games[0]))}</a>` : ''}</div><ul>${games.slice(0, 4).map((g) => tile(g, { eager: true })).join('')}</ul></div></section>
+<section class="wrap" id="game"><div class="head"><h2>${L.allGames}</h2><span id="count" data-t="${L.count}" aria-live="polite">${t(L.count, { n: games.length })}</span></div>
+<div class="chips" role="group" aria-label="${L.category}"><button aria-pressed="true" data-f="">${L.all}</button>${cats.map((c) => `<button aria-pressed="false" data-f="${e(c)}">${e(c)}</button>`).join('')}</div>
+<ul class="grid" id="grid">${games.map((g) => tile(g, { badge: true })).join('')}</ul><p id="none" hidden>${L.none}</p></section>
+<section class="wrap"><div class="head"><h2>${L.latest}</h2><a href="${L.article}">${L.allArticles}</a></div><ul class="posts">${articles.slice(0, 3).map(post).join('')}</ul></section>`,
 });
 await write({
-  path: '/artikel/', nav: '/artikel/', title: `Artikel game terbaru | ${cfg.name}`, desc: 'Review dan berita game terbaru untuk pemain Indonesia.',
-  body: `<section class="wrap"><div class="head"><h1>Artikel terbaru</h1><span>${articles.length} artikel</span></div><ul class="posts">${articles.map(post).join('')}</ul></section>`,
+  path: L.article, nav: L.article, title: `${L.listTitle} | ${cfg.name}`, desc: L.listDesc,
+  body: `<section class="wrap"><div class="head"><h1>${L.latest}</h1><span>${t(L.articleCount, { n: articles.length })}</span></div><ul class="posts">${articles.map(post).join('')}</ul></section>`,
 });
 await write({
-  path: '/tentang/', nav: '/tentang/', title: `Tentang | ${cfg.name}`, desc: `Tentang ${cfg.name}, kumpulan game browser dan simulator Indonesia.`,
-  body: `<section class="wrap prose"><h1>Tentang ${cfg.name}</h1><p>${cfg.name} mengumpulkan game browser, game simulator, dan artikel game Indonesia di satu tempat. Daftarnya diperbarui secara berkala.</p><p>Setiap game dibuka langsung di situs atau toko resmi pembuatnya.</p><p>Nama game, logo, dan merek dagang adalah milik pemiliknya masing-masing.</p></section>`,
+  path: L.about, nav: L.about, title: `${L.aboutNav} | ${cfg.name}`, desc: t(L.aboutDesc),
+  body: `<section class="wrap prose"><h1>${t(L.aboutTitle)}</h1>${L.aboutText.map((p) => `<p>${t(p)}</p>`).join('')}</section>`,
 });
 for (const g of games) {
   const same = [...games.filter((x) => x !== g && x.category === g.category), ...games.filter((x) => x.category !== g.category)].slice(0, 8);
   await write({
-    path: `/game/${g.slug}/`, nav: '/#game', title: `${g.name} | ${cfg.name}`, desc: g.excerpt || `${g.name}, game ${g.category.toLowerCase()} Indonesia.`, image: g.image,
+    path: `/game/${g.slug}/`, nav: '/#game', title: `${g.name} | ${cfg.name}`, desc: g.excerpt || t(L.gameDesc, { name: g.name, cat: g.category.toLowerCase() }), image: g.image,
     body: `<div class="wrap layout"><div>${crumb([g.category, `/?k=${encodeURIComponent(g.category)}`], [g.name])}
-<div class="stage"><div>${cover(g.slug, g.name, g.image, true)}${g.play ? `<a class="btn" href="${e(g.play)}" target="_blank" rel="noopener">Main sekarang</a><p>Dibuka di ${e(new URL(g.play).host)}</p>` : ''}</div><strong>${e(g.name)}</strong></div>
-<div class="info"><h1>${e(g.name)}</h1>${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.about ? `<p>${e(g.about)}</p>` : ''}${g.how ? `<h2>Cara main</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${g.developer ? `<h2>Pembuat game</h2><p>Dibuat oleh ${e(g.developer)}.</p>` : ''}</div>
-<h2>Baca juga</h2><ul class="posts">${articles.slice(0, 2).map(post).join('')}</ul></div>
-<aside><h2>Game serupa</h2><ul class="side">${same.map((x) => tile(x)).join('')}</ul></aside></div>`,
+<div class="stage"><div>${cover(g.slug, g.name, g.image, true)}${g.play ? `<a class="btn" href="${e(g.play)}" target="_blank" rel="noopener">${L.play}</a><p>${t(L.opens, { host: e(new URL(g.play).host) })}</p>` : ''}</div><strong>${e(g.name)}</strong></div>
+<div class="info"><h1>${e(g.name)}</h1>${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.about ? `<p>${e(g.about)}</p>` : ''}${g.how ? `<h2>${L.how}</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${g.developer ? `<h2>${L.maker}</h2><p>${t(L.madeBy, { dev: e(g.developer) })}</p>` : ''}</div>
+<h2>${L.readAlso}</h2><ul class="posts">${articles.slice(0, 2).map(post).join('')}</ul></div>
+<aside><h2>${L.similar}</h2><ul class="side">${same.map((x) => tile(x)).join('')}</ul></aside></div>`,
   });
 }
 // Trang tóm tắt bài viết.
 for (const a of articles) {
   await write({
-    path: `/artikel/${a.slug}/`, nav: '/artikel/', title: `${a.title} | ${cfg.name}`, desc: a.excerpt, image: a.image,
-    body: `<article class="wrap article">${crumb(['Artikel', '/artikel/'], [a.title])}<h1>${e(a.title)}</h1><time datetime="${e(a.date)}">${day(a.date)}</time>${cover(a.slug, a.title, a.image, true)}${a.excerpt ? `<p class="lead">${e(a.excerpt)}</p>` : ''}<a class="btn plain" href="/#game">Lihat semua game</a></article>
-<section class="wrap"><div class="head"><h2>Artikel lainnya</h2><a href="/artikel/">Semua artikel</a></div><ul class="posts">${articles.filter((x) => x !== a).slice(0, 3).map(post).join('')}</ul></section>`,
+    path: `${L.article}${a.slug}/`, nav: L.article, title: `${a.title} | ${cfg.name}`, desc: a.excerpt, image: a.image,
+    body: `<article class="wrap article">${crumb([L.articles, L.article], [a.title])}<h1>${e(a.title)}</h1><time datetime="${e(a.date)}">${day(a.date)}</time>${a.image ? cover(a.slug, a.title, a.image, true) : ''}${a.excerpt ? `<p class="lead">${e(a.excerpt)}</p>` : ''}${(a.body ?? []).map((p) => `<p>${e(p)}</p>`).join('')}${a.links?.length ? `<h2>${L.links}</h2><ul class="links">${a.links.map((l) => `<li><a href="${e(l.url)}" target="_blank" rel="noopener">${e(l.text)}</a></li>`).join('')}</ul>` : ''}<a class="btn plain" href="/#game">${L.seeGames}</a></article>
+<section class="wrap"><div class="head"><h2>${L.otherArticles}</h2><a href="${L.article}">${L.allArticles}</a></div><ul class="posts">${articles.filter((x) => x !== a).slice(0, 3).map(post).join('')}</ul></section>`,
   });
 }
-await writeFile(new URL('404.html', out), page({ path: '/404', title: `Halaman tidak ditemukan | ${cfg.name}`, desc: '', body: '<section class="wrap prose"><h1>Halaman tidak ditemukan</h1><p>Game ini mungkin sudah dihapus. <a href="/">Lihat semua game</a></p></section>' }));
+await writeFile(new URL('404.html', out), page({ path: '/404', title: `${L.lost} | ${cfg.name}`, desc: '', body: `<section class="wrap prose"><h1>${L.lost}</h1><p>${L.lostText} <a href="/">${L.seeGames}</a></p></section>` }));
 await writeFile(new URL('sitemap.xml', out), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((u) => `<url><loc>${cfg.siteUrl}${u}</loc></url>`).join('')}</urlset>\n`);
 await writeFile(new URL('robots.txt', out), `User-agent: *\nAllow: /\nSitemap: ${cfg.siteUrl}/sitemap.xml\n`);
-console.log(`Đã dựng ${urls.length} trang vào dist/`);
+console.log(`Đã dựng ${urls.length} trang vào ${site === 'id' ? 'dist' : `dist-${site}`}/`);

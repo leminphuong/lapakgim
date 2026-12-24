@@ -1,6 +1,7 @@
 const grid = document.getElementById('grid');
 if (grid) {
   const input = document.querySelector('input[type=search]');
+  const count = document.getElementById('count');
   const chips = [...document.querySelectorAll('[data-f]')];
   const params = new URLSearchParams(location.search);
   let cat = params.get('k') || '';
@@ -15,7 +16,7 @@ if (grid) {
       n += ok;
     }
     chips.forEach((c) => c.setAttribute('aria-pressed', c.dataset.f === cat));
-    document.getElementById('count').textContent = n + ' game';
+    count.textContent = count.dataset.t.replace('{n}', n);
     document.getElementById('none').hidden = n > 0;
   };
   const jump = () => document.getElementById('game').scrollIntoView();
