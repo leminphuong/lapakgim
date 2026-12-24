@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-24T10:31:04.456Z",
+ "updatedAt": "2026-12-24T17:47:37.274Z",
  "games": [
+  {
+   "slug": "seram",
+   "name": "Seram",
+   "category": "Horor",
+   "image": "/img/games/seram.webp",
+   "addedAt": "2026-12-24T17:47:37.274Z",
+   "play": "https://seram.pages.dev/",
+   "developer": "",
+   "excerpt": "Main Seram, game horor pontianak 3D buatan Malaysia. Cari kunci dan keluar sebelum pontianak menemukanmu. Gratis di HP dan PC, tanpa download."
+  },
+  {
+   "slug": "ngantor-terus",
+   "name": "Ngantor Terus",
+   "category": "Simulasi",
+   "image": "/img/games/ngantor-terus.webp",
+   "addedAt": "2026-12-24T17:47:37.274Z",
+   "play": "https://gleamgleam.itch.io/ngantor-terus",
+   "developer": "",
+   "excerpt": "Main Ngantor Terus, game simulasi karyawan kantor di Indonesia. Berangkat dari kos, layani tamu, jaga stamina, dan naik jabatan. Gratis di browser."
+  },
+  {
+   "slug": "pelari-nusantara",
+   "name": "Pelari Nusantara",
+   "category": "Olahraga",
+   "image": "/img/games/pelari-nusantara.webp",
+   "addedAt": "2026-12-24T17:47:37.274Z",
+   "play": "https://pelari-kalcer-delta.vercel.app/",
+   "developer": "",
+   "excerpt": "Main Pelari Nusantara, game lari maraton 3D bergaya voxel. Ikuti 12 race dari Jakarta sampai Gunung Merbabu dan kumpulkan 36 medali. Gratis di browser."
+  },
   {
    "slug": "balik-kampung-bakar-batu",
    "name": "Balik Kampung Bakar Batu",
