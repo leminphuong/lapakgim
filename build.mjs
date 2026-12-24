@@ -28,7 +28,7 @@ const out = new URL(site === 'id' ? 'dist/' : `dist-${site}/`, root);
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
 // Mỗi trang chỉ chép ảnh chia sẻ (static/og) của chính nó.
-const wanted = (f) => { const slug = f.match(/[\\/]og[\\/]([\w-]+)\.jpg$/)?.[1]; return !slug || slug === `home-${site}` || games.some((g) => g.slug === slug); };
+const wanted = (f) => { const slug = f.match(/[\\/]og[\\/]([\w-]+)\.jpg$/)?.[1]; return !slug || slug === `home-${site}` || games.some((g) => slug === g.slug || slug === `${g.slug}-${site}`); };
 await cp(new URL('static/', root), out, { recursive: true, filter: (f) => wanted(f) && (site === 'id' || !/[\\/]static[\\/]img$/.test(f)) });
 if (L.css) await appendFile(new URL('style.css', out), `:root{--font:"Plus Jakarta Sans","${L.font}",system-ui,sans-serif}${L.css}\n`);
 
@@ -37,10 +37,11 @@ const day = (d) => (Number.isNaN(Date.parse(d)) ? '' : new Date(d).toLocaleDateS
 const hue = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
 const crumb = (...x) => `<nav class="crumb" aria-label="Breadcrumb"><a href="/">${L.home}</a>${x.map(([t, h]) => ` › ${h ? `<a href="${e(h)}">${e(t)}</a>` : `<span aria-current="page">${e(t)}</span>`}`).join('')}</nav>`;
 const cats = [...new Set([...synced, ...own].map((g) => g.category))];
-// Ảnh thẻ chia sẻ (1200x630): static/og/<slug>.jpg cho game, home-<mã>.jpg cho trang không có ảnh riêng.
+// Ảnh thẻ chia sẻ (1200x630): static/og/<slug>.jpg cho game (<slug>-<mã>.jpg nếu logo khác theo nước), home-<mã>.jpg cho trang không có ảnh riêng.
 // Mạng xã hội hay bỏ qua ảnh webp vuông và lấy nhầm ảnh khác trong trang.
 const share = (path, image) => {
-  const jpg = [path.startsWith('/game/') && `/og/${path.split('/')[2]}.jpg`, !image && `/og/home-${site}.jpg`].find((p) => p && existsSync(new URL(`static${p}`, root)));
+  const slug = path.startsWith('/game/') && path.split('/')[2];
+  const jpg = [slug && `/og/${slug}-${site}.jpg`, slug && `/og/${slug}.jpg`, !image && `/og/home-${site}.jpg`].find((p) => p && existsSync(new URL(`static${p}`, root)));
   if (jpg) return `<meta property="og:image" content="${cfg.siteUrl}${jpg}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">`;
   return image ? `<meta property="og:image" content="${e(new URL(image, cfg.siteUrl).href)}">` : '';
 };
@@ -103,9 +104,9 @@ await write({
 // Chơi ngay trong trang: chỉ đặt "embed" cho game của mình hoặc game có quyền nhúng rõ ràng.
 // Nút riêng sang link gốc của game, cho ai muốn chơi ở trang của game.
 const visit = (g) => `<a class="btn plain alt" href="${e(g.play)}" target="_blank" rel="noopener">${t(L.visit, { host: e(new URL(g.play).host) })}</a>`;
-// Game mà bài nói tới: theo link trong bài, không có thì theo tên game trong tiêu đề ("Bakso Simulator 2" không phải "Bakso Simulator").
+// Game mà bài nói tới: theo link đầu tiên tới trang game trong bài, không có thì theo tên game trong tiêu đề ("Bakso Simulator 2" không phải "Bakso Simulator").
 const plainText = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-const gameOf = (a) => games.find((g) => a.links?.some((l) => l.url === gameUrl(g))) ?? games.find((g) => new RegExp(`(^| )${plainText(g.name)}(?! \\d)( |$)`, 'u').test(plainText(a.title)));
+const gameOf = (a) => a.links?.map((l) => games.find((g) => l.url === gameUrl(g))).find(Boolean) ?? games.find((g) => new RegExp(`(^| )${plainText(g.name)}(?! \\d)( |$)`, 'u').test(plainText(a.title)));
 const frame = (g) => `<div class="stage frame"><div class="poster"${g.image ? ` style="--p:url('${e(g.image)}')"` : ''}>${cover(g.slug, g.name, g.image, true)}<a class="btn" id="main" href="${e(g.play)}" target="_blank" rel="noopener">${L.play}</a></div><iframe id="play" hidden data-src="${e(g.embed)}" title="${e(g.name)}" allow="autoplay; fullscreen; gamepad; screen-wake-lock" allowfullscreen></iframe><div class="under"><strong>${e(g.name)}</strong><button class="btn" id="full" hidden data-x="${L.exit}">${L.full}</button></div></div>`;
 for (const g of games) {
   const about = (a) => a.links?.some((l) => l.url === gameUrl(g)); // bài viết về chính game này lên trước
