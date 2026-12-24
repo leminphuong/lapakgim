@@ -1,9 +1,12 @@
-// Dựng site tĩnh vào dist/ từ data/content.json.
+// Dựng site tĩnh vào dist/ từ data/content.json (tự đồng bộ) và data/own.json (game tự thêm).
 import { readFile, writeFile, mkdir, rm, cp } from 'node:fs/promises';
 import cfg from './config.mjs';
 
 const root = new URL('./', import.meta.url);
-const { updatedAt, games, articles } = JSON.parse(await readFile(new URL('data/content.json', root), 'utf8'));
+const read = async (f) => JSON.parse(await readFile(new URL(f, root), 'utf8'));
+const { updatedAt, games: synced, articles } = await read('data/content.json');
+const own = await read('data/own.json');
+const games = [...own, ...synced.filter((g) => !own.some((o) => o.slug === g.slug))];
 const out = new URL('dist/', root);
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
@@ -13,7 +16,7 @@ const e = (s = '') => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)}
 const day = (d) => (Number.isNaN(Date.parse(d)) ? '' : new Date(d).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' }));
 const hue = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
 const crumb = (...x) => `<nav class="crumb" aria-label="Breadcrumb"><a href="/">Beranda</a>${x.map(([t, h]) => ` › ${h ? `<a href="${e(h)}">${e(t)}</a>` : `<span aria-current="page">${e(t)}</span>`}`).join('')}</nav>`;
-const cats = [...new Set(games.map((g) => g.category))];
+const cats = [...new Set([...synced, ...own].map((g) => g.category))];
 const fresh = (g) => Date.now() - Date.parse(g.addedAt) < 14 * 864e5;
 
 const cover = (slug, label, image, eager) =>
@@ -76,7 +79,7 @@ for (const g of games) {
     path: `/game/${g.slug}/`, nav: '/#game', title: `${g.name} | ${cfg.name}`, desc: g.excerpt || `${g.name}, game ${g.category.toLowerCase()} Indonesia.`, image: g.image,
     body: `<div class="wrap layout"><div>${crumb([g.category, `/?k=${encodeURIComponent(g.category)}`], [g.name])}
 <div class="stage"><div>${cover(g.slug, g.name, g.image, true)}${g.play ? `<a class="btn" href="${e(g.play)}" target="_blank" rel="noopener">Main sekarang</a><p>Dibuka di ${e(new URL(g.play).host)}</p>` : ''}</div><strong>${e(g.name)}</strong></div>
-<div class="info"><h1>${e(g.name)}</h1>${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.developer ? `<h2>Pembuat game</h2><p>Dibuat oleh ${e(g.developer)}.</p>` : ''}</div>
+<div class="info"><h1>${e(g.name)}</h1>${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.about ? `<p>${e(g.about)}</p>` : ''}${g.how ? `<h2>Cara main</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${g.developer ? `<h2>Pembuat game</h2><p>Dibuat oleh ${e(g.developer)}.</p>` : ''}</div>
 <h2>Baca juga</h2><ul class="posts">${articles.slice(0, 2).map(post).join('')}</ul></div>
 <aside><h2>Game serupa</h2><ul class="side">${same.map((x) => tile(x)).join('')}</ul></aside></div>`,
   });

@@ -21,6 +21,7 @@ Nếu tên `simulator-id` đã có người dùng, chọn tên khác rồi sửa
 
 - Lịch chạy của GitHub có thể trễ vài phút tới vài chục phút.
 - Nếu nguồn đổi cấu trúc, bộ đồng bộ báo lỗi trong tab Actions và giữ nguyên dữ liệu cũ.
+- Game tự thêm nằm ở `data/own.json`, luôn đứng đầu danh sách và không bị bộ đồng bộ ghi đè. Ảnh vuông 512×512 để trong `static/img/games`.
 - Ảnh được chép về `static/img`. Lấy lại toàn bộ mô tả: `node sync.mjs --full`.
 - Đổi tên và mô tả: `config.mjs`. Đổi màu: đầu file `static/style.css`.
 - Chạy thử trên máy (Node 20 trở lên): `npm run build`, rồi `npx serve dist`.

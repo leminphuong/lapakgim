@@ -1,0 +1,19 @@
+[
+ {
+  "slug": "nasi-goreng-simulator-3d",
+  "name": "Nasi Goreng Simulator 3D",
+  "category": "Memasak",
+  "image": "/img/games/nasi-goreng-simulator-3d.webp",
+  "addedAt": "2026-12-24T00:00:00.000Z",
+  "play": "https://nasi-goreng-simulator-3d.pages.dev/",
+  "excerpt": "Main Nasi Goreng Simulator 3D langsung di browser. Ketuk wajan, masak 12 nasi goreng Nusantara, dan layani pembeli malam di Jalan Kenanga. Gratis, tanpa download.",
+  "about": "Gerobak Bapak buka lagi malam ini. Masak nasi goreng dari berbagai kota, dari Kampung dan Tek-Tek sampai Teri Medan, Seafood, dan Aceh. Delapan pelanggan tetap punya cerita masing-masing, dan ada satu resep rahasia peninggalan Bapak.",
+  "how": [
+   "Ketuk wajan tiga kali untuk memanggil pembeli. Ketukan yang rata memberi tip tambahan.",
+   "Nyalakan api, lalu masukkan bahan sesuai urutan di kertas pesanan.",
+   "Tahan tombol minyak, kecap, atau saus sampai jarum masuk zona hijau.",
+   "Geser di wajan untuk mengaduk, usap cepat ke atas untuk melempar. Nasi yang diam di dasar bisa gosong.",
+   "Sajikan di piring, tambah pelengkap yang diminta, lalu berikan ke pembeli."
+  ]
+ }
+]
