@@ -1,5 +1,24 @@
 [
  {
+  "slug": "kue-natal-simulator-3d",
+  "name": "Kue Natal Simulator 3D",
+  "category": "Memasak",
+  "image": "/img/games/kue-natal-simulator-3d.webp",
+  "addedAt": "2026-12-24T13:40:00.000Z",
+  "play": "https://kue-natal-simulator-3d.pages.dev/",
+  "embed": "https://kue-natal-simulator-3d.pages.dev/",
+  "excerpt": "Main Kue Natal Simulator 3D langsung di browser. Aduk adonan, cetak kue jahe, panggang nastar dan kastengel, lalu hias untuk pembeli. Gratis, tanpa download.",
+  "about": "Toko kue Oma di Pasar Natal Manado buka lagi malam ini. Bunyikan loncengnya, terima pesanan, lalu kerjakan sendiri dari mencampur bahan sampai menghias kue.\n\nAda 12 resep, dari Kue Jahe Manusia, Nastar Nanas, dan Kastengel Keju sampai Klappertaart Manado. Delapan pelanggan tetap masing-masing ingat satu potongan resep Oma, dan kalau lengkap, Rumah Jahe Oma masuk ke menu.",
+  "how": [
+   "Bunyikan lonceng tiga kali untuk memanggil pembeli. Tempo yang rata menambah tip.",
+   "Nyalakan oven lebih dulu, supaya sudah panas saat kuenya siap.",
+   "Masukkan bahan sesuai nota, tuang cairannya sampai garis hijau, lalu tahan Aduk. Jangan terlalu lama.",
+   "Angkat adonan ke meja. Gilas dan cetak, atau tahan tombolnya dan lepas saat ukurannya pas.",
+   "Panggang, lalu putar loyang di tengah jalan karena bagian belakang oven lebih panas. Keluarkan saat keemasan.",
+   "Hias sesuai pesanan, bungkus kado kalau diminta, lalu antar."
+  ]
+ },
+ {
   "slug": "bakso-simulator",
   "name": "Bakso Simulator",
   "category": "Memasak",
