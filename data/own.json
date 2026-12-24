@@ -1,12 +1,31 @@
 [
  {
+  "slug": "ayam-geprek-simulator-3d",
+  "name": "Ayam Geprek Simulator 3D",
+  "category": "Memasak",
+  "image": "/img/games/ayam-geprek-simulator-3d.webp",
+  "addedAt": "2026-12-24T10:20:00.000Z",
+  "play": "https://ayam-geprek-simulator-3d.pages.dev/",
+  "embed": "https://ayam-geprek-simulator-3d.pages.dev/",
+  "excerpt": "Main Ayam Geprek Simulator 3D langsung di browser. Goreng ayam sampai keemasan, ulek sambal di cobek, geprek, dan layani pembeli. Gratis, tanpa download.",
+  "about": "Warung geprek Ibu di Gang Melati, dekat kampus, buka lagi sore ini. Kamu yang memegang cobeknya sekarang: balur ayam, jaga suhu minyak, hitung cabai sesuai pesanan, lalu geprek.\n\nAda 12 resep, dari Sambal Bawang sampai Sambal Matah dan Sambal Mangga. Delapan pelanggan tetap masing-masing menyimpan satu potongan resep Ibu. Kumpulkan semuanya untuk membuka menu rahasia.",
+  "how": [
+   "Ketuk cobek tiga kali untuk memanggil pembeli. Ketukan yang rata menambah tip.",
+   "Nyalakan api. Sambil menunggu minyak panas, balur ayam dengan tepung, celup ke air es, balur tepung lagi, lalu tahan Remas.",
+   "Goreng di suhu 160 sampai 185 derajat. Balik saat bagian bawahnya keemasan, angkat saat dalamnya matang.",
+   "Pindah ke cobek, masukkan cabai sesuai jumlah di pesanan, lalu tahan Ulek.",
+   "Taruh ayam di atas sambal dan geprek. Tiga sampai lima pukulan biasanya pas.",
+   "Sajikan, tambahkan pelengkap yang diminta, lalu antar ke pembeli."
+  ]
+ },
+ {
   "slug": "nasi-goreng-simulator-3d",
   "name": "Nasi Goreng Simulator 3D",
   "category": "Memasak",
   "image": "/img/games/nasi-goreng-simulator-3d.webp",
   "addedAt": "2026-12-24T00:00:00.000Z",
   "play": "https://nasi-goreng-simulator-3d.pages.dev/",
-    "embed": "https://nasi-goreng-simulator-3d.pages.dev/",
+  "embed": "https://nasi-goreng-simulator-3d.pages.dev/",
   "excerpt": "Main Nasi Goreng Simulator 3D langsung di browser. Ketuk wajan, masak 12 nasi goreng Nusantara, dan layani pembeli malam di Jalan Kenanga. Gratis, tanpa download.",
   "about": "Gerobak Bapak buka lagi malam ini. Masak nasi goreng dari berbagai kota, dari Kampung dan Tek-Tek sampai Teri Medan, Seafood, dan Aceh. Delapan pelanggan tetap punya cerita masing-masing, dan ada satu resep rahasia peninggalan Bapak.",
   "how": [
