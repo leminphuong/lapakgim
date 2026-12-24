@@ -41,7 +41,8 @@ Cùng một mã nguồn dựng thêm ba trang. Nội dung các trang này nhập
 - `data/content.json` do bộ đồng bộ ghi, không sửa tay.
 - Game: `slug`, `name`, `category` (dùng chuyên mục đã có), `play`, `developer`, `image`, `addedAt`, `excerpt`, `about` (cách đoạn bằng dòng trống), `how` (từng bước).
 - Bài: `slug`, `title`, `date`, `excerpt`, `image`, `body` (mỗi phần tử một đoạn, `## ` và `### ` là tiêu đề phụ), `links` (`text`, `url`). Link `/game/<slug>/` nối bài với game, và trang game đó tự hiện bài này ở mục đọc thêm.
-- Ảnh khi chia sẻ link game: `static/og/<slug>.jpg`, 1200×630. Thiếu thì dùng ảnh bìa, nhưng mạng xã hội hay bỏ qua ảnh webp vuông.
+- Ảnh khi chia sẻ link: `static/og/<slug>.jpg` cho game, `static/og/home-<mã>.jpg` cho trang chủ và trang không có ảnh riêng, đều 1200×630. Game thiếu ảnh này thì dùng ảnh bìa, nhưng mạng xã hội hay bỏ qua ảnh webp vuông.
+- Làm ảnh chia sẻ cho game mới trên trang Indonesia: `python og.py` (cần Pillow), xem trước bằng `python og.py --list`. Lịch Indonesia tự chạy lệnh này mỗi ngày.
 - Game có `embed` thì chơi ngay trong trang. Chỉ dùng cho game của mình hoặc game có quyền nhúng rõ ràng.
 - Dựng xong chạy `node check.mjs <mã>`: bắt trùng lặp, nội dung bị mất, chuyên mục lạ, link hỏng và mã thô.
 - Đẩy dữ liệu của Nhật, Đài Loan, Thái Lan: mở đầu tin nhắn commit bằng `[CF-Pages-Skip]` để trang Indonesia không dựng lại.

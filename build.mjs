@@ -27,8 +27,8 @@ const para = (p) => { const [, h, x] = p.match(/^(##|###) (.+)$/) ?? []; return 
 const out = new URL(site === 'id' ? 'dist/' : `dist-${site}/`, root);
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
-// Mỗi trang chỉ chép ảnh chia sẻ (static/og) của game có trên trang đó.
-const wanted = (f) => { const slug = f.match(/[\\/]og[\\/]([\w-]+)\.jpg$/)?.[1]; return !slug || games.some((g) => g.slug === slug); };
+// Mỗi trang chỉ chép ảnh chia sẻ (static/og) của chính nó.
+const wanted = (f) => { const slug = f.match(/[\\/]og[\\/]([\w-]+)\.jpg$/)?.[1]; return !slug || slug === `home-${site}` || games.some((g) => g.slug === slug); };
 await cp(new URL('static/', root), out, { recursive: true, filter: (f) => wanted(f) && (site === 'id' || !/[\\/]static[\\/]img$/.test(f)) });
 if (L.css) await appendFile(new URL('style.css', out), `:root{--font:"Plus Jakarta Sans","${L.font}",system-ui,sans-serif}${L.css}\n`);
 
@@ -37,10 +37,11 @@ const day = (d) => (Number.isNaN(Date.parse(d)) ? '' : new Date(d).toLocaleDateS
 const hue = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
 const crumb = (...x) => `<nav class="crumb" aria-label="Breadcrumb"><a href="/">${L.home}</a>${x.map(([t, h]) => ` › ${h ? `<a href="${e(h)}">${e(t)}</a>` : `<span aria-current="page">${e(t)}</span>`}`).join('')}</nav>`;
 const cats = [...new Set([...synced, ...own].map((g) => g.category))];
-// Ảnh thẻ chia sẻ: có static/og/<slug>.jpg (1200x630) thì dùng, vì mạng xã hội hay bỏ qua ảnh webp vuông và lấy nhầm ảnh khác trong trang.
+// Ảnh thẻ chia sẻ (1200x630): static/og/<slug>.jpg cho game, home-<mã>.jpg cho trang không có ảnh riêng.
+// Mạng xã hội hay bỏ qua ảnh webp vuông và lấy nhầm ảnh khác trong trang.
 const share = (path, image) => {
-  const jpg = path.startsWith('/game/') && `/og/${path.split('/')[2]}.jpg`;
-  if (jpg && existsSync(new URL(`static${jpg}`, root))) return `<meta property="og:image" content="${cfg.siteUrl}${jpg}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">`;
+  const jpg = [path.startsWith('/game/') && `/og/${path.split('/')[2]}.jpg`, !image && `/og/home-${site}.jpg`].find((p) => p && existsSync(new URL(`static${p}`, root)));
+  if (jpg) return `<meta property="og:image" content="${cfg.siteUrl}${jpg}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">`;
   return image ? `<meta property="og:image" content="${e(new URL(image, cfg.siteUrl).href)}">` : '';
 };
 const fresh = (g) => Date.now() - Date.parse(g.addedAt) < 14 * 864e5;
