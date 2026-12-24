@@ -1,4 +1,4 @@
-# LapakGim
+# Simulator
 
 Site tĩnh tổng hợp game và bài viết mới từ MainSeru. Không có trang quản trị, không cần API key.
 Mỗi giờ GitHub Actions kiểm tra nguồn. Có gì mới thì lưu vào repo và Cloudflare Pages tự deploy lại.
@@ -8,14 +8,14 @@ Mỗi giờ GitHub Actions kiểm tra nguồn. Có gì mới thì lưu vào repo
 1. Tạo repo mới trên GitHub và đưa toàn bộ thư mục này lên, gồm cả thư mục ẩn `.github`.
 2. Vào Cloudflare, mở Workers & Pages, tạo dự án **Pages** và kết nối với repo đó.
 3. Điền:
-   - Project name: `lapakgim` (đây là phần đứng trước `.pages.dev`)
+   - Project name: `simulator-id` (đây là phần đứng trước `.pages.dev`)
    - Framework preset: None
    - Build command: `npm run build`
    - Build output directory: `dist`
 4. Bấm deploy. Lần build đầu tự lấy đủ dữ liệu từ nguồn.
 5. Trên GitHub, mở tab Actions, chọn "Cap nhat moi gio" và bấm Run workflow để thử ngay.
 
-Nếu tên `lapakgim` đã có người dùng, chọn tên khác rồi sửa `siteUrl` trong `config.mjs`.
+Nếu tên `simulator-id` đã có người dùng, chọn tên khác rồi sửa `siteUrl` trong `config.mjs`.
 
 ## Ghi chú
 
