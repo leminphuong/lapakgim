@@ -27,7 +27,9 @@ const para = (p) => { const [, h, x] = p.match(/^(##|###) (.+)$/) ?? []; return 
 const out = new URL(site === 'id' ? 'dist/' : `dist-${site}/`, root);
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
-await cp(new URL('static/', root), out, { recursive: true, filter: (f) => site === 'id' || !/[\\/]static[\\/]img$/.test(f) });
+// Mỗi trang chỉ chép ảnh chia sẻ (static/og) của game có trên trang đó.
+const wanted = (f) => { const slug = f.match(/[\\/]og[\\/]([\w-]+)\.jpg$/)?.[1]; return !slug || games.some((g) => g.slug === slug); };
+await cp(new URL('static/', root), out, { recursive: true, filter: (f) => wanted(f) && (site === 'id' || !/[\\/]static[\\/]img$/.test(f)) });
 if (L.css) await appendFile(new URL('style.css', out), `:root{--font:"Plus Jakarta Sans","${L.font}",system-ui,sans-serif}${L.css}\n`);
 
 const e = (s = '') => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
