@@ -1,6 +1,86 @@
 {
- "updatedAt": "2026-12-24T03:29:36.507Z",
+ "updatedAt": "2026-12-24T10:31:04.456Z",
  "games": [
+  {
+   "slug": "balik-kampung-bakar-batu",
+   "name": "Balik Kampung Bakar Batu",
+   "category": "Simulasi",
+   "image": "/img/games/balik-kampung-bakar-batu.webp",
+   "addedAt": "2026-12-24T10:31:04.456Z",
+   "play": "https://kgbakarbatu.naimlud.workers.dev/",
+   "developer": "",
+   "excerpt": "Main Balik Kampung Bakar Batu, game mobil 3D keliling kampung di Johor Bahru. Pilih kendaraan, cuaca, dan rute. Gratis di browser, tanpa download."
+  },
+  {
+   "slug": "kopo-punya-cerita",
+   "name": "Kopo Punya Cerita",
+   "category": "Simulasi",
+   "image": "/img/games/kopo-punya-cerita.webp",
+   "addedAt": "2026-12-24T10:31:04.456Z",
+   "play": "https://kopo-punya-cerita.pages.dev/",
+   "developer": "",
+   "excerpt": "Main Kopo Punya Cerita, game motor 3D di Jalan Kopo, Bandung. Bantu tujuh warga, kejar angkot, dan kumpulkan 21 bintang. Gratis di browser, tanpa download."
+  },
+  {
+   "slug": "pelari-kalcer",
+   "name": "Pelari Kalcer",
+   "category": "Olahraga",
+   "image": "/img/games/pelari-kalcer.webp",
+   "addedAt": "2026-12-24T10:31:04.456Z",
+   "play": "https://claude.ai/artifact/Qs91oCFvsmrjL5yQ9nb4JC",
+   "developer": "",
+   "excerpt": "Main Pelari Kalcer, game lari maraton 3D di Jakarta, Bandung, Bali, dan Yogyakarta. Salip 29 pelari, lompat, dan lempar barang. Gratis, tanpa download."
+  },
+  {
+   "slug": "jalan-pulang",
+   "name": "Jalan Pulang",
+   "category": "Simulasi",
+   "image": "/img/games/jalan-pulang.webp",
+   "addedAt": "2026-12-24T10:31:04.456Z",
+   "play": "https://jalan-pulang-bus.vercel.app/",
+   "developer": "",
+   "excerpt": "Main Jalan Pulang, simulator santai rebahan di kamar sleeper bus saat hujan. Atur suasana, cuaca, dan kamera sesukamu. Gratis di browser, tanpa download."
+  },
+  {
+   "slug": "ngider-bandung",
+   "name": "Ngider Bandung",
+   "category": "Simulasi",
+   "image": "/img/games/ngider-bandung.webp",
+   "addedAt": "2026-12-24T10:31:04.456Z",
+   "play": "https://ngider.madariyanhadi.com/",
+   "developer": "",
+   "excerpt": "Main Ngider Bandung, game naik motor matic 3D dari Asia Afrika ke Braga. Lewati macet, tetap tertib, dan jemput Ayang tepat waktu. Gratis, tanpa download."
+  },
+  {
+   "slug": "nasi-goreng-simulator-3d",
+   "name": "Nasi Goreng Simulator 3D",
+   "category": "Memasak",
+   "image": "/img/games/nasi-goreng-simulator-3d.webp",
+   "addedAt": "2026-12-24T10:31:04.456Z",
+   "play": "https://nasi-goreng-simulator-3d.pages.dev/",
+   "developer": "",
+   "excerpt": "Main Nasi Goreng Simulator 3D, game masak nasi goreng tek-tek di gerobak malam. Aduk, lempar wajan, dan layani pembeli. Gratis di browser, tanpa download."
+  },
+  {
+   "slug": "loket-2",
+   "name": "Loket 2: Kelurahan Sukamaju",
+   "category": "Simulasi",
+   "image": "/img/games/loket-2.webp",
+   "addedAt": "2026-12-24T10:31:04.456Z",
+   "play": "https://loket-2.pages.dev/",
+   "developer": "",
+   "excerpt": "Main Loket 2, game simulator petugas kelurahan. Cocokkan e-KTP dan surat RT, lalu ACC atau tolak berkas warga. Gratis di browser, tanpa download."
+  },
+  {
+   "slug": "juragan-laundry",
+   "name": "Juragan Laundry",
+   "category": "Simulasi",
+   "image": "/img/games/juragan-laundry.webp",
+   "addedAt": "2026-12-24T10:31:04.456Z",
+   "play": "https://juraganlaundry.my.id/",
+   "developer": "",
+   "excerpt": "Main Juragan Laundry, game simulator usaha laundry kiloan. Terima cucian, atur harga, dan gaji karyawan. Gratis di browser HP dan PC, tanpa download."
+  },
   {
    "slug": "badminton-27",
    "name": "Badminton 27: Bulu Tangkis 3D",
