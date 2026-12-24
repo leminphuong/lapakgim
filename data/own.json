@@ -1,5 +1,24 @@
 [
  {
+  "slug": "bakso-simulator",
+  "name": "Bakso Simulator",
+  "category": "Memasak",
+  "image": "/img/games/bakso-simulator.webp",
+  "addedAt": "2026-12-24T10:40:00.000Z",
+  "play": "https://bakso-simulator.pages.dev/",
+  "embed": "https://bakso-simulator.pages.dev/",
+  "excerpt": "Main Bakso Simulator langsung di browser. Peras adonan bakso, jaga kuah tetap bening, dan layani pembeli di gerobak Jalan Melati. Gratis, tanpa download.",
+  "about": "Gerobak bakso Ibu di Jalan Melati buka lagi. Ketuk mangkoknya, tunggu pembeli datang, lalu masak pesanan mereka dari memeras adonan sampai meracik kuah.\n\nAda 12 resep, dari Bakso Kampung dan Bakso Malang sampai Bakso Beranak. Delapan pelanggan tetap masing-masing ingat satu potongan resep Ibu, dan kalau lengkap, Bakso Warisan masuk ke menu.\n\nGame ini berbeda dan tidak terkait dengan Bakso Simulator dari Akhir Pekan Studio.",
+  "how": [
+   "Ketuk mangkok tiga kali untuk memanggil pembeli. Ketukan yang rata menambah tip.",
+   "Nyalakan api, tunggu kuah mendidih, lalu masukkan bahan sesuai urutan di nota.",
+   "Tahan tombol bakso untuk memeras adonan, lepas saat lingkarannya hijau. Bakso yang mengapung sudah matang.",
+   "Buang busa sebelum mengaduk supaya kuah tidak keruh.",
+   "Masukkan mie dan sayur paling akhir, aduk supaya tidak menggumpal, lalu segera angkat.",
+   "Tuang kuah dan saus ke mangkok sampai masuk daerah hijau, beri pelengkap, lalu antar."
+  ]
+ },
+ {
   "slug": "ayam-geprek-simulator-3d",
   "name": "Ayam Geprek Simulator 3D",
   "category": "Memasak",

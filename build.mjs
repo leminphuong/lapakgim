@@ -101,6 +101,11 @@ await write({
   body: `<section class="wrap prose"><h1>${t(L.aboutTitle)}</h1>${L.aboutText.map((p) => `<p>${t(p)}</p>`).join('')}</section>`,
 });
 // Chơi ngay trong trang: chỉ đặt "embed" cho game của mình hoặc game có quyền nhúng rõ ràng.
+// Nút riêng sang link gốc của game, cho ai muốn chơi ở trang của game.
+const visit = (g) => `<a class="btn plain alt" href="${e(g.play)}" target="_blank" rel="noopener">${t(L.visit, { host: e(new URL(g.play).host) })}</a>`;
+// Game mà bài nói tới: theo link trong bài, không có thì theo tên game trong tiêu đề ("Bakso Simulator 2" không phải "Bakso Simulator").
+const plainText = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const gameOf = (a) => games.find((g) => a.links?.some((l) => l.url === gameUrl(g))) ?? games.find((g) => new RegExp(`(^| )${plainText(g.name)}(?! \\d)( |$)`, 'u').test(plainText(a.title)));
 const frame = (g) => `<div class="stage frame"><div class="poster"${g.image ? ` style="--p:url('${e(g.image)}')"` : ''}>${cover(g.slug, g.name, g.image, true)}<a class="btn" id="main" href="${e(g.play)}" target="_blank" rel="noopener">${L.play}</a></div><iframe id="play" hidden data-src="${e(g.embed)}" title="${e(g.name)}" allow="autoplay; fullscreen; gamepad; screen-wake-lock" allowfullscreen></iframe><div class="under"><strong>${e(g.name)}</strong><button class="btn" id="full" hidden data-x="${L.exit}">${L.full}</button></div></div>`;
 for (const g of games) {
   const about = (a) => a.links?.some((l) => l.url === gameUrl(g)); // bài viết về chính game này lên trước
@@ -109,16 +114,17 @@ for (const g of games) {
     path: `/game/${g.slug}/`, nav: '/#game', title: `${g.name} | ${cfg.name}`, desc: g.excerpt || t(L.gameDesc, { name: g.name, cat: g.category.toLowerCase() }), image: g.image,
     body: `<div class="wrap layout"><div>${crumb([g.category, `/?k=${encodeURIComponent(g.category)}`], [g.name])}
 ${g.embed ? frame(g) : `<div class="stage"><div>${cover(g.slug, g.name, g.image, true)}${g.play ? `<a class="btn" href="${e(g.play)}" target="_blank" rel="noopener">${L.play}</a><p>${t(L.opens, { host: e(new URL(g.play).host) })}</p>` : ''}</div><strong>${e(g.name)}</strong></div>`}
-<div class="info"><h1>${e(g.name)}</h1>${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.about ? g.about.split('\n\n').map((p) => `<p>${e(p)}</p>`).join('') : ''}${g.how ? `<h2>${L.how}</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${g.developer ? `<h2>${L.maker}</h2><p>${t(L.madeBy, { dev: e(g.developer) })}</p>` : ''}</div>
+<div class="info"><h1>${e(g.name)}</h1>${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.embed ? `<p>${visit(g)}</p>` : ''}${g.about ? g.about.split('\n\n').map((p) => `<p>${e(p)}</p>`).join('') : ''}${g.how ? `<h2>${L.how}</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${g.developer ? `<h2>${L.maker}</h2><p>${t(L.madeBy, { dev: e(g.developer) })}</p>` : ''}</div>
 <h2>${L.readAlso}</h2><ul class="posts">${[...articles.filter(about), ...articles.filter((a) => !about(a))].slice(0, 2).map(post).join('')}</ul></div>
 <aside><h2>${L.similar}</h2><ul class="side">${same.map((x) => tile(x)).join('')}</ul></aside></div>`,
   });
 }
 // Trang tóm tắt bài viết.
 for (const a of articles) {
+  const g = gameOf(a);
   await write({
     path: `${L.article}${a.slug}/`, nav: L.article, title: `${a.title} | ${cfg.name}`, desc: a.excerpt, image: a.image,
-    body: `<article class="wrap article">${crumb([L.articles, L.article], [a.title])}<h1>${e(a.title)}</h1><time datetime="${e(a.date)}">${day(a.date)}</time>${a.image ? cover(a.slug, a.title, a.image, true) : ''}${a.excerpt ? `<p class="lead">${e(a.excerpt)}</p>` : ''}${(a.body ?? []).map(para).join('')}${a.links?.length ? `<h2>${L.links}</h2><ul class="links">${a.links.map((l) => `<li><a href="${e(l.url)}"${l.url.startsWith('/') ? '' : ' target="_blank" rel="noopener"'}>${e(l.text)}</a></li>`).join('')}</ul>` : ''}<a class="btn plain" href="/#game">${L.seeGames}</a></article>
+    body: `<article class="wrap article">${crumb([L.articles, L.article], [a.title])}<h1>${e(a.title)}</h1><time datetime="${e(a.date)}">${day(a.date)}</time>${a.image ? cover(a.slug, a.title, a.image, true) : ''}${a.excerpt ? `<p class="lead">${e(a.excerpt)}</p>` : ''}${(a.body ?? []).map(para).join('')}${a.links?.length ? `<h2>${L.links}</h2><ul class="links">${a.links.map((l) => `<li><a href="${e(l.url)}"${l.url.startsWith('/') ? '' : ' target="_blank" rel="noopener"'}>${e(l.text)}</a></li>`).join('')}</ul>` : ''}<div class="acts">${g?.play ? `<a class="btn" href="${gameUrl(g)}${g.embed ? '#main' : ''}">${e(t(L.heroPlay, g))}</a>${visit(g)}` : ''}<a class="btn plain${g?.play ? ' alt' : ''}" href="/#game">${L.seeGames}</a></div></article>
 <section class="wrap"><div class="head"><h2>${L.otherArticles}</h2><a href="${L.article}">${L.allArticles}</a></div><ul class="posts">${articles.filter((x) => x !== a).slice(0, 3).map(post).join('')}</ul></section>`,
   });
 }
