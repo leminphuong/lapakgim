@@ -33,7 +33,7 @@ const fresh = (g) => Date.now() - Date.parse(g.addedAt) < 14 * 864e5;
 const cover = (slug, label, image, eager) =>
   `<span class="cover" style="--h:${hue(slug)}"><b aria-hidden="true">${e(label)}</b>${image ? `<img src="${e(image)}" alt="" ${eager ? '' : 'loading="lazy" '}decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</span>`;
 const tile = (g, o = {}) =>
-  `<li data-cat="${e(g.category)}" data-name="${e(g.name.toLowerCase())}"><a class="tile" href="/game/${g.slug}/">${cover(g.slug, g.name, g.image, o.eager)}${o.badge && fresh(g) ? '<i class="new">${L.fresh}</i>' : ''}<strong>${e(g.name)}</strong><small>${e(g.category)}</small></a></li>`;
+  `<li data-cat="${e(g.category)}" data-name="${e(g.name.toLowerCase())}"><a class="tile" href="/game/${g.slug}/">${cover(g.slug, g.name, g.image, o.eager)}${o.badge && fresh(g) ? `<i class="new">${L.fresh}</i>` : ''}<strong>${e(g.name)}</strong><small>${e(g.category)}</small></a></li>`;
 const post = (a) =>
   `<li><a class="post" href="${L.article}${a.slug}/">${cover(a.slug, a.title, a.image)}<time datetime="${e(a.date)}">${day(a.date)}</time><strong>${e(a.title)}</strong></a></li>`;
 
