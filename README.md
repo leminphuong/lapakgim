@@ -31,6 +31,19 @@ Cùng một mã nguồn dựng thêm ba trang. Nội dung các trang này nhập
 - Chữ trên giao diện: `locales.mjs`.
 - Thêm nước: thêm một mục ở cả hai file trên và một file `data/<mã>.json`.
 
+## Thêm game và bài viết
+
+| Trang | Game | Bài viết | Cách lên trang thật |
+|---|---|---|---|
+| Indonesia (`id`) | `data/own.json` | `data/own-articles.json` | đẩy lên nhánh `main`, Cloudflare tự dựng |
+| Nhật, Đài Loan, Thái Lan | `games` trong `data/<mã>.json` | `articles` trong `data/<mã>.json` | dựng rồi `npx wrangler pages deploy dist-<mã> --project-name simulator-<mã> --branch main` |
+
+- `data/content.json` do bộ đồng bộ ghi, không sửa tay.
+- Game: `slug`, `name`, `category` (dùng chuyên mục đã có), `play`, `developer`, `image`, `addedAt`, `excerpt`, `about` (cách đoạn bằng dòng trống), `how` (từng bước).
+- Bài: `slug`, `title`, `date`, `excerpt`, `image`, `body` (mỗi phần tử một đoạn, `## ` và `### ` là tiêu đề phụ), `links` (`text`, `url`). Link `/game/<slug>/` nối bài với game, và trang game đó tự hiện bài này ở mục đọc thêm.
+- Dựng xong chạy `node check.mjs <mã>`: bắt trùng lặp, nội dung bị mất, chuyên mục lạ, link hỏng và mã thô.
+- Đẩy dữ liệu của Nhật, Đài Loan, Thái Lan: mở đầu tin nhắn commit bằng `[CF-Pages-Skip]` để trang Indonesia không dựng lại.
+
 ## Ghi chú
 
 - Lịch chạy của GitHub có thể trễ vài phút tới vài chục phút.
