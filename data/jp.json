@@ -201,7 +201,7 @@
    "category": "アクション",
    "play": "https://sushida.net/",
    "developer": "Neutral",
-   "image": "",
+   "image": "/covers/sushida-typing.webp",
    "excerpt": "回転寿司のお皿が流れてしまう前に、表示された言葉をローマ字で打つタイピングゲームです。何皿食べて、どれだけ元を取れるかを競います。",
    "about": "「し」はsiでもshiでも入力できるなど、いつもの打ち方のまま遊べます。サウンドやふりがな、ローマ字表示は設定で切り替えられます。遊ぶにはキーボードとWebGL対応のブラウザが必要です。",
    "how": [

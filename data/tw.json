@@ -69,7 +69,7 @@
    "name": "餐廳服務員收銀機點餐模擬器",
    "category": "模擬",
    "play": "https://jasminechuang.github.io/cashier_stimulator/",
-   "image": "",
+   "image": "/covers/pos-cashier-simulator.webp",
    "excerpt": "站上台式餐廳櫃台，聽客人點滷肉飯、牛肉麵和飲料，逐項輸入收銀機，再算折扣、找零錢，努力守住服務評分。",
    "about": "一款專心玩「點餐與結帳」的小品，有每日任務關卡、店務升級和 100 位客人圖鑑。",
    "how": [
@@ -84,7 +84,7 @@
    "name": "夜市小吃王",
    "category": "模擬",
    "play": "https://nightmarkrt.netlify.app/",
-   "image": "",
+   "image": "/covers/night-market-snack-king.webp",
    "excerpt": "從路邊攤車起家的 3D 夜市小吃店，每天採購、擺桌椅、備料再開門營業，靠滷肉飯和珍珠奶茶慢慢累積本錢。",
    "about": "遊戲第一天有阿嬤帶你認識流程。菜單之後還能解鎖炸雞排、蚵仔煎、芒果冰、豆花、臭豆腐等台灣小吃，也可以升級設備、裝潢和人手。",
    "how": [
@@ -174,7 +174,7 @@
    "name": "羽球對決 2.5D",
    "category": "運動",
    "play": "https://badmintonduel.com/",
-   "image": "",
+   "image": "/covers/badminton-duel-25d.webp",
    "excerpt": "手機、電腦都能打的羽球遊戲，單打雙打都有，右手滑動就能打出高遠球、切球和殺球，也能開房間找朋友對戰。",
    "about": "預設由電腦幫忙跑位，新手可以先專心練擊球；AI 難度從簡單一路到超地獄，另有挑戰賽與線上房間。",
    "how": [

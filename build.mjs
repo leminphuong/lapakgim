@@ -1,6 +1,7 @@
 // Dựng site tĩnh. "node build.mjs" dựng bản Indonesia vào dist/ từ data/content.json (tự đồng bộ)
 // và data/own.json, data/own-articles.json (game và bài tự thêm, bộ đồng bộ không ghi đè). "node build.mjs tw|th|jp" dựng nước khác vào dist-<mã>/ từ data/<mã>.json.
 import { readFile, writeFile, appendFile, mkdir, rm, cp } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import indonesia, { sites } from './config.mjs';
 import locales from './locales.mjs';
 
@@ -34,6 +35,12 @@ const day = (d) => (Number.isNaN(Date.parse(d)) ? '' : new Date(d).toLocaleDateS
 const hue = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
 const crumb = (...x) => `<nav class="crumb" aria-label="Breadcrumb"><a href="/">${L.home}</a>${x.map(([t, h]) => ` › ${h ? `<a href="${e(h)}">${e(t)}</a>` : `<span aria-current="page">${e(t)}</span>`}`).join('')}</nav>`;
 const cats = [...new Set([...synced, ...own].map((g) => g.category))];
+// Ảnh thẻ chia sẻ: có static/og/<slug>.jpg (1200x630) thì dùng, vì mạng xã hội hay bỏ qua ảnh webp vuông và lấy nhầm ảnh khác trong trang.
+const share = (path, image) => {
+  const jpg = path.startsWith('/game/') && `/og/${path.split('/')[2]}.jpg`;
+  if (jpg && existsSync(new URL(`static${jpg}`, root))) return `<meta property="og:image" content="${cfg.siteUrl}${jpg}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">`;
+  return image ? `<meta property="og:image" content="${e(new URL(image, cfg.siteUrl).href)}">` : '';
+};
 const fresh = (g) => Date.now() - Date.parse(g.addedAt) < 14 * 864e5;
 
 const cover = (slug, label, image, eager) =>
@@ -52,7 +59,7 @@ function page({ path, title, desc, nav, body, image }) {
 <html lang="${L.lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">${analytics}
 <title>${e(title)}</title><meta name="description" content="${e(desc)}">
 <link rel="canonical" href="${e(cfg.siteUrl + path)}"><meta name="theme-color" content="#15131c">
-<meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(desc)}"><meta property="og:type" content="website">${image ? `<meta property="og:image" content="${e(new URL(image, cfg.siteUrl).href)}">` : ''}
+<meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="${e(cfg.name)}"><meta property="og:url" content="${cfg.siteUrl}${path}">${share(path, image)}
 <link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800${L.font ? `&family=${L.font.replaceAll(' ', '+')}:wght@400..800` : ''}&display=swap"><link rel="stylesheet" href="/style.css"></head>
 <body><a class="skip" href="#isi">${L.skip}</a>
 <header><div class="wrap bar"><a class="brand" href="/"><img src="/icon.svg" width="36" height="36" alt=""><span>${cfg.name}<small>${cfg.tagline}</small></span></a>
@@ -90,13 +97,15 @@ await write({
   path: L.about, nav: L.about, title: `${L.aboutNav} | ${cfg.name}`, desc: t(L.aboutDesc),
   body: `<section class="wrap prose"><h1>${t(L.aboutTitle)}</h1>${L.aboutText.map((p) => `<p>${t(p)}</p>`).join('')}</section>`,
 });
+// Chơi ngay trong trang: chỉ đặt "embed" cho game của mình hoặc game có quyền nhúng rõ ràng.
+const frame = (g) => `<div class="stage frame"><iframe id="play" src="${e(g.embed)}" title="${e(g.name)}" allow="autoplay; fullscreen; gamepad; screen-wake-lock" allowfullscreen></iframe><div class="under"><strong>${e(g.name)}</strong><a class="btn" id="full" href="${e(g.play)}" target="_blank" rel="noopener">${L.full}</a></div></div>`;
 for (const g of games) {
   const about = (a) => a.links?.some((l) => l.url === gameUrl(g)); // bài viết về chính game này lên trước
   const same = [...games.filter((x) => x !== g && x.category === g.category), ...games.filter((x) => x.category !== g.category)].slice(0, 8);
   await write({
     path: `/game/${g.slug}/`, nav: '/#game', title: `${g.name} | ${cfg.name}`, desc: g.excerpt || t(L.gameDesc, { name: g.name, cat: g.category.toLowerCase() }), image: g.image,
     body: `<div class="wrap layout"><div>${crumb([g.category, `/?k=${encodeURIComponent(g.category)}`], [g.name])}
-<div class="stage"><div>${cover(g.slug, g.name, g.image, true)}${g.play ? `<a class="btn" href="${e(g.play)}" target="_blank" rel="noopener">${L.play}</a><p>${t(L.opens, { host: e(new URL(g.play).host) })}</p>` : ''}</div><strong>${e(g.name)}</strong></div>
+${g.embed ? frame(g) : `<div class="stage"><div>${cover(g.slug, g.name, g.image, true)}${g.play ? `<a class="btn" href="${e(g.play)}" target="_blank" rel="noopener">${L.play}</a><p>${t(L.opens, { host: e(new URL(g.play).host) })}</p>` : ''}</div><strong>${e(g.name)}</strong></div>`}
 <div class="info"><h1>${e(g.name)}</h1>${g.excerpt ? `<p>${e(g.excerpt)}</p>` : ''}${g.about ? g.about.split('\n\n').map((p) => `<p>${e(p)}</p>`).join('') : ''}${g.how ? `<h2>${L.how}</h2><ol>${g.how.map((s) => `<li>${e(s)}</li>`).join('')}</ol>` : ''}${g.developer ? `<h2>${L.maker}</h2><p>${t(L.madeBy, { dev: e(g.developer) })}</p>` : ''}</div>
 <h2>${L.readAlso}</h2><ul class="posts">${[...articles.filter(about), ...articles.filter((a) => !about(a))].slice(0, 2).map(post).join('')}</ul></div>
 <aside><h2>${L.similar}</h2><ul class="side">${same.map((x) => tile(x)).join('')}</ul></aside></div>`,

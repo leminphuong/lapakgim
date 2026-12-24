@@ -26,3 +26,10 @@ if (grid) {
   draw();
   if (cat || input.value) jump();
 }
+// Toàn màn hình cho game chơi trong trang. Máy không hỗ trợ (iPhone cũ) thì link mở game ở tab mới.
+const full = document.getElementById('full');
+if (full && document.fullscreenEnabled) full.addEventListener('click', (ev) => {
+  ev.preventDefault();
+  const game = document.getElementById('play');
+  game.requestFullscreen().then(() => game.focus(), () => window.open(full.href, '_blank', 'noopener'));
+});
