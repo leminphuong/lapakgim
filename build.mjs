@@ -86,7 +86,7 @@ async function write(p) {
 await write({
   path: '/', nav: '/', title: `${cfg.name} | ${cfg.tagline}`,
   desc: t(L.homeDesc, { n: games.length }),
-  body: `<section class="hero"><div class="wrap"><div class="txt"><h1>${L.hero}</h1><p>${L.heroText}</p>${games[0] ? `<a class="btn" href="/game/${games[0].slug}/">${e(t(L.heroPlay, games[0]))}</a>` : ''}</div><ul>${games.slice(0, 4).map((g) => tile(g, { eager: true })).join('')}</ul></div></section>
+  body: `<section class="hero"><div class="wrap"><div class="txt"><h1>${L.hero}</h1><p>${L.heroText}</p>${games[0] ? `<a class="btn" href="/game/${games[0].slug}/${games[0].embed ? '#main' : ''}">${e(t(L.heroPlay, games[0]))}</a>` : ''}</div><ul>${games.slice(0, 4).map((g) => tile(g, { eager: true })).join('')}</ul></div></section>
 <section class="wrap" id="game"><div class="head"><h2>${L.allGames}</h2><span id="count" data-t="${L.count}" aria-live="polite">${t(L.count, { n: games.length })}</span></div>
 <div class="chips" role="group" aria-label="${L.category}"><button aria-pressed="true" data-f="">${L.all}</button>${cats.map((c) => `<button aria-pressed="false" data-f="${e(c)}">${e(c)}</button>`).join('')}</div>
 <ul class="grid" id="grid">${games.map((g) => tile(g, { badge: true })).join('')}</ul><p id="none" hidden>${L.none}</p></section>
@@ -101,7 +101,7 @@ await write({
   body: `<section class="wrap prose"><h1>${t(L.aboutTitle)}</h1>${L.aboutText.map((p) => `<p>${t(p)}</p>`).join('')}</section>`,
 });
 // Chơi ngay trong trang: chỉ đặt "embed" cho game của mình hoặc game có quyền nhúng rõ ràng.
-const frame = (g) => `<div class="stage frame"><iframe id="play" src="${e(g.embed)}" title="${e(g.name)}" allow="autoplay; fullscreen; gamepad; screen-wake-lock" allowfullscreen></iframe><div class="under"><strong>${e(g.name)}</strong><a class="btn" id="full" href="${e(g.play)}" target="_blank" rel="noopener">${L.full}</a></div></div>`;
+const frame = (g) => `<div class="stage frame"><div class="poster"${g.image ? ` style="--p:url('${e(g.image)}')"` : ''}>${cover(g.slug, g.name, g.image, true)}<a class="btn" id="main" href="${e(g.play)}" target="_blank" rel="noopener">${L.play}</a></div><iframe id="play" hidden data-src="${e(g.embed)}" title="${e(g.name)}" allow="autoplay; fullscreen; gamepad; screen-wake-lock" allowfullscreen></iframe><div class="under"><strong>${e(g.name)}</strong><button class="btn" id="full" hidden data-x="${L.exit}">${L.full}</button></div></div>`;
 for (const g of games) {
   const about = (a) => a.links?.some((l) => l.url === gameUrl(g)); // bài viết về chính game này lên trước
   const same = [...games.filter((x) => x !== g && x.category === g.category), ...games.filter((x) => x.category !== g.category)].slice(0, 8);

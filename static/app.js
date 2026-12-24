@@ -26,10 +26,30 @@ if (grid) {
   draw();
   if (cat || input.value) jump();
 }
-// Toàn màn hình cho game chơi trong trang. Máy không hỗ trợ (iPhone cũ) thì link mở game ở tab mới.
-const full = document.getElementById('full');
-if (full && document.fullscreenEnabled) full.addEventListener('click', (ev) => {
-  ev.preventDefault();
+// Game chơi trong trang: bấm chơi là đầy màn hình ngay. Khung phủ kín cửa sổ trước, rồi xin toàn màn hình thật;
+// máy không cho (iPhone, trình duyệt trong app) thì vẫn phủ kín cửa sổ, có nút thoát.
+const start = document.getElementById('main');
+if (start) {
   const game = document.getElementById('play');
-  game.requestFullscreen().then(() => game.focus(), () => window.open(full.href, '_blank', 'noopener'));
-});
+  const full = document.getElementById('full');
+  const poster = start.parentElement;
+  const label = full.textContent;
+  const fill = (on) => {
+    document.documentElement.classList.toggle('fill', on);
+    full.textContent = on ? full.dataset.x : label;
+  };
+  const open = () => {
+    if (!game.src) {
+      game.src = game.dataset.src;
+      game.hidden = full.hidden = false;
+      poster.hidden = true;
+    }
+    fill(true);
+    game.focus();
+    poster.parentElement.requestFullscreen?.().catch(() => {});
+  };
+  poster.addEventListener('click', (ev) => { ev.preventDefault(); open(); });
+  document.addEventListener('fullscreenchange', () => document.fullscreenElement || fill(false));
+  full.addEventListener('click', () => (document.documentElement.classList.contains('fill') ? fill(false) : open()));
+  if (location.hash === '#main') open();
+}
