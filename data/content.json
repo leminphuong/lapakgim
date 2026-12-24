@@ -1,6 +1,16 @@
 {
- "updatedAt": "2026-12-23T21:57:34.249Z",
+ "updatedAt": "2026-12-24T02:42:07.325Z",
  "games": [
+  {
+   "slug": "badminton-27",
+   "name": "Badminton 27: Bulu Tangkis 3D",
+   "category": "Olahraga",
+   "image": "https://mainseru-id.pages.dev/images/games/badminton-27.webp",
+   "addedAt": "2026-12-24T02:42:07.325Z",
+   "play": "https://badminton27.pages.dev/",
+   "developer": "",
+   "excerpt": "Badminton 27 adalah game bulu tangkis 3D berbahasa Indonesia yang berjalan di browser. Pilih tunggal putra,…"
+  },
   {
    "slug": "jom-niaga",
    "name": "Jom Niaga! Pasar Malam Simulator",
