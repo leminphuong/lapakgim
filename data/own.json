@@ -1,5 +1,25 @@
 [
  {
+  "slug": "ikan-goreng-simulator-3d",
+  "name": "Ikan Goreng Simulator 3D",
+  "category": "Memasak",
+  "image": "/img/games/ikan-goreng-simulator-3d.webp",
+  "addedAt": "2026-12-25T03:38:00.000Z",
+  "play": "https://ikan-goreng-simulator-3d.pages.dev/",
+  "embed": "https://ikan-goreng-simulator-3d.pages.dev/",
+  "excerpt": "Main Ikan Goreng Simulator 3D langsung di browser. Bersihkan ikan, goreng sampai keemasan, ulek sambal, dan memancing di Teluk Kenari. 21 resep, gratis, tanpa download.",
+  "about": "Warung ikan goreng Kakek di Teluk Kenari buka lagi. Kerik sisik ikan, kerat badannya, lumuri bumbu kuning atau tepung, lalu goreng sampai kedua sisinya keemasan. Sambil menunggu, ulek sambalnya di cobek sesuai jumlah cabai yang diminta pembeli.\n\nAda 21 resep, dari Kembung Penyet Sambal Bawang, Lele Penyet Lamongan, dan Gurame Pecak Betawi sampai Kakap Rica-Rica dan Cumi Tepung Saus Padang. Ikan yang masih basah membuat minyak meletup, dan kulit yang dibalik terlalu cepat bisa sobek.\n\nDi luar dapur kamu bisa memancing 24 jenis tangkapan di dermaga, muara, dan laut lepas, menawar harga di pasar ikan, berteman dengan Oyen si kucing, dan mengikuti cerita sepuluh bab.",
+  "how": [
+   "Ketuk cobek tiga kali untuk memanggil pembeli. Tempo yang rata menambah tip.",
+   "Di Wajan, tahan Minyak goreng sampai garis hijau, lalu besarkan api.",
+   "Di Papan, kerik sisiknya, kerat tiga kali, lap sampai kering, lalu lumuri bumbu atau tepung dan tahan Balur.",
+   "Goreng di suhu 160 sampai 185°. Jangan buru-buru dibalik: kulit yang belum keemasan masih lengket dan bisa sobek.",
+   "Sambil menunggu, pindah ke Cobek. Hitung cabainya sesuai pesanan, lalu tahan Ulek atau geser ulekannya.",
+   "Resep penyet: taruh ikan di cobek, lalu penyet. Resep siram: langsung sajikan, sambalnya dituang di piring.",
+   "Tambahkan pelengkap yang diminta, lalu antar."
+  ]
+ },
+ {
   "slug": "steak-simulator-3d",
   "name": "Steak Simulator 3D",
   "category": "Memasak",
