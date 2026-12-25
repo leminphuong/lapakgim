@@ -1,5 +1,25 @@
 [
  {
+  "slug": "ayam-goreng-simulator-3d",
+  "name": "Ayam Goreng Simulator 3D",
+  "category": "Memasak",
+  "image": "/img/games/ayam-goreng-simulator-3d.webp",
+  "addedAt": "2026-12-25T01:20:00.000Z",
+  "play": "https://ayam-goreng-simulator-3d.pages.dev/",
+  "embed": "https://ayam-goreng-simulator-3d.pages.dev/",
+  "excerpt": "Main Ayam Goreng Simulator 3D langsung di browser. Ulek bumbu, balur ayam, goreng sampai keemasan, dan taburi kremes. 20 resep, gratis, tanpa download.",
+  "about": "Warung ayam goreng Mbah Sumi di Gang Kenanga buka lagi. Ulek bumbunya, balurkan ke ayam, isi minyak, jaga api, lalu goreng sampai keemasan. Ayamnya mengapung di wajan dan bisa didorong dengan serok.\n\nAda 20 resep, dari Ayam Goreng Kuning, Kremes, Lengkuas, Kalasan, dan Ayam Tangkap Aceh sampai Karaage Jepang, Yansuji Taiwan, dan Ayam Goreng Hat Yai. Delapan pelanggan tetap masing-masing ingat satu potongan resep Mbah Sumi, dan ceritanya berjalan sepuluh bab.",
+  "how": [
+   "Ketuk cobek tiga kali untuk memanggil pembeli. Tempo yang rata menambah tip.",
+   "Masukkan bumbu sesuai nota, tahan Ulek, lalu tekan Balurkan.",
+   "Tahan Remas sampai bumbunya meresap. Resep bertepung: tepung, air es, tepung, lalu Remas lagi.",
+   "Isi minyak sampai garis hijau, nyalakan api, tunggu panas, lalu masukkan ayam satu per satu.",
+   "Ketuk ayam untuk membaliknya saat bagian bawah keemasan. Geser untuk mendorongnya, karena bagian tengah wajan paling panas.",
+   "Angkat saat dalamnya matang, lalu goreng taburannya di minyak yang sama. Taburan cepat gosong.",
+   "Sajikan, tambahkan pelengkap yang diminta, lalu antar."
+  ]
+ },
+ {
   "slug": "kue-natal-simulator-3d",
   "name": "Kue Natal Simulator 3D",
   "category": "Memasak",
