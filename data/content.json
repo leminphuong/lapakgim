@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T03:11:09.241Z",
+ "updatedAt": "2026-12-25T03:11:58.028Z",
  "games": [
   {
    "slug": "zero-apex",
@@ -140,16 +140,6 @@
    "play": "https://juraganlaundry.my.id/",
    "developer": "",
    "excerpt": "Main Juragan Laundry, game simulator usaha laundry kiloan. Terima cucian, atur harga, dan gaji karyawan. Gratis di browser HP dan PC, tanpa download."
-  },
-  {
-   "slug": "badminton-27",
-   "name": "Badminton 27: Bulu Tangkis 3D",
-   "category": "Olahraga",
-   "image": "/img/games/badminton-27.webp",
-   "addedAt": "2026-12-24T02:42:07.325Z",
-   "play": "https://badminton27.pages.dev/",
-   "developer": "",
-   "excerpt": "Main Badminton 27, game bulu tangkis 3D di browser berbahasa Indonesia. Pilih tunggal atau ganda, ikuti turnamen dan karier, lalu menangkan laga."
   },
   {
    "slug": "jom-niaga",

@@ -116,7 +116,7 @@ async function sync() {
   for (const [, open, body] of home.matchAll(/(<li\b[^>]*\bdata-cat=[^>]*>)([\s\S]*?)<\/li>/gi)) {
     const slug = attr(tags(body, 'a')[0], 'href').match(/\/game\/([\w-]+)\/?$/)?.[1];
     const name = text(body.match(/class="game-name"[^>]*>([\s\S]*?)<\/span>/i)?.[1]);
-    if (slug && name && !tiles.some((t) => t.slug === slug))
+    if (slug && name && !cfg.hidden.includes(slug) && !tiles.some((t) => t.slug === slug))
       tiles.push({ slug, name, category: attr(open, 'data-cat'), image: abs(attr(tags(body, 'img')[0], 'src')) });
   }
   guard('Game', tiles.length, old.games.length);
