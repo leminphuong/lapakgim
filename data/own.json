@@ -1,5 +1,24 @@
 [
  {
+  "slug": "sate-simulator-3d",
+  "name": "Sate Simulator 3D",
+  "category": "Memasak",
+  "image": "/img/games/sate-simulator-3d.webp",
+  "addedAt": "2026-12-25T05:20:00.000Z",
+  "play": "https://sate-simulator-3d.pages.dev/",
+  "embed": "https://sate-simulator-3d.pages.dev/",
+  "excerpt": "Main Sate Simulator 3D langsung di browser. Tusuk, kipas, balik, dan lempar sate di atas bara, lalu keliling enam kota Asia. 21 resep, gratis, tanpa download.",
+  "about": "Laras mewarisi Si Asap, van sate biru milik Mbah Warso. Tusuk bahannya sesuai nota, kipas arang sampai baranya pas, oles kedua sisi, lalu tuang saus dan antar ke pembeli. Setiap tusuk punya fisika sendiri: bisa menggelinding, dilempar salto, jatuh ke bara, atau dicuri kucing.\n\nAda 21 resep, dari Sate Ayam Ponorogo, Sate Padang, Sate Buntel, dan Sate Lilit sampai Negima, Satay Gai, dan Kung Phao. Lemak yang menetes bisa menyalakan api, jadi siapkan air di dekat tangan.\n\nVannya berangkat dari Solo, lalu singgah di Padang, Bali, Taipei, Osaka, dan Bangkok. Di jalan kamu bisa menumis saus sendiri, menawar harga di pasar, menerima katering, dan mengumpulkan sepuluh halaman resep Mbah Warso.\n\nGame browser ini berbeda dan tidak terkait dengan game lain di itch.io yang juga bernama Sate Simulator.",
+  "how": [
+   "Kipas arang tiga kali untuk memanggil pembeli. Tempo yang rata menambah tip.",
+   "Tusuk bahan sesuai urutan di nota, lalu taruh satenya di atas bara.",
+   "Tahan Kipas sampai jarum bara masuk daerah hijau. Bara yang tidak dikipas akan redup.",
+   "Ketuk satu tusuk untuk membaliknya, geser menyamping untuk membalik sederet, usap ke atas untuk salto, tahan untuk mengangkat dan memindahkan.",
+   "Oles kedua sisi. Minyak menjaga daging tetap juicy, tapi kebanyakan minyak memancing api: percikkan air.",
+   "Angkat, tuang saus sampai daerah hijau, tambahkan pelengkap, lalu antar."
+  ]
+ },
+ {
   "slug": "ikan-goreng-simulator-3d",
   "name": "Ikan Goreng Simulator 3D",
   "category": "Memasak",
