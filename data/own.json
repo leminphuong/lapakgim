@@ -1,5 +1,24 @@
 [
  {
+  "slug": "tahu-bulat-simulator",
+  "name": "Tahu Bulat Simulator",
+  "category": "Memasak",
+  "image": "/img/games/tahu-bulat-simulator.webp",
+  "addedAt": "2026-12-25T01:45:00.000Z",
+  "play": "https://tahu-bulat-simulator.pages.dev/",
+  "embed": "https://tahu-bulat-simulator.pages.dev/",
+  "excerpt": "Main Tahu Bulat Simulator langsung di browser. Jualan dari mobil bak, jaga suhu minyak, goreng dadakan, dan kocok bumbu tabur. 21 resep, gratis, tanpa download.",
+  "about": "Mobil bak Abah keliling lagi di Kampung Cikapas. Panggil pembeli lewat toa, tunggu minyaknya panas, goreng tahu sampai keemasan di enam sisinya, lalu kocok dengan bumbu tabur.\n\nAda 21 resep, dari Tahu Bulat Original, Balado, dan Keju sampai Sotong Gulung Pedas, Cireng Bumbu Rujak, dan Paket Nonton Bareng. Delapan pelanggan tetap masing-masing ingat satu potongan resep Abah, dan kalau lengkap, Tahu Bulat Resep Abah masuk ke menu.\n\nGame browser ini berbeda dan tidak terkait dengan Tahu Bulat maupun Tahu Bulat Simulator dari Own Games.",
+  "how": [
+   "Tekan toa tiga kali untuk memanggil pembeli. Jeda yang rata menambah tip.",
+   "Tahan tombol minyak sampai daerah hijau, nyalakan api, lalu tunggu sampai 160 derajat.",
+   "Masukkan gorengan sesuai nota. Aduk dan balik supaya semua sisinya keemasan.",
+   "Jaga suhu. Minyak dingin membuat gorengan berminyak, minyak terlalu panas membuatnya gosong.",
+   "Angkat ke baskom, tahan toples bumbu sampai daerah hijau, lalu kocok sampai rata.",
+   "Tambahkan pelengkap yang diminta, lalu berikan ke pembeli."
+  ]
+ },
+ {
   "slug": "ayam-goreng-simulator-3d",
   "name": "Ayam Goreng Simulator 3D",
   "category": "Memasak",
