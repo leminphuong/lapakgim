@@ -1,5 +1,24 @@
 [
  {
+  "slug": "alchemy-simulator-3d",
+  "name": "Alchemy Simulator 3D",
+  "category": "Simulasi",
+  "image": "/img/games/alchemy-simulator-3d.webp",
+  "addedAt": "2026-12-25T07:35:00.000Z",
+  "play": "https://alchemy-simulator-3d.pages.dev/",
+  "embed": "https://alchemy-simulator-3d.pages.dev/",
+  "excerpt": "Main Alchemy Simulator 3D langsung di browser. Tumbuk bahan ajaib, aduk kuali, gambar rune, dan lihat efek kocaknya. 26 ramuan, gratis, tanpa download.",
+  "about": "Kamu mewarisi Menara Bintang, toko ramuan milik alkemis Orion yang tiba-tiba menghilang. Yang tersisa hanya kuali tua, surat di pintu, dan seekor kodok cerewet bernama Kodi.\n\nPelanggan datang dengan masalah aneh: tidak bisa tidur, takut gelap, atau ingin melihat konser dari baris belakang. Tumbuk bahan di lumpang, tuang cairan, atur api, dan aduk ke arah yang benar. Cairannya bergerak sungguhan, bahan mengapung, larut, bahkan melompat keluar.\n\nKalau racikanmu tepat, pelanggan melayang, bernapas api, atau menari. Kalau meleset, hasilnya biasanya lebih lucu lagi.\n\nAda 26 ramuan, 32 bahan, 26 efek, dan 24 keanehan untuk ditemukan di lab bebas. Kelola pasar, kebun, dan etalase, ikuti cerita sepuluh bab, layani 18 pelanggan tetap, main tantangan harian, Malam Purnama, dan duel lewat tautan. Setiap ramuan yang diminum terpotret di album, dan kamu bisa merekam video 30 detik.\n\nGame browser ini berbeda dan tidak terkait dengan game lain di itch.io yang juga bernama Alchemy Simulator.",
+  "how": [
+   "Bunyikan lonceng dan baca pesanan. Kamu boleh minta bayaran lebih.",
+   "Tumbuk bahan keras di lumpang sampai jadi bubuk halus.",
+   "Tuang cairan, masukkan bahan, beri sedikit minyak naga, lalu nyalakan api.",
+   "Aduk ke arah yang benar dan jaga suhu di zona hijau.",
+   "Warna cairan berubah empat fase. Angkat tepat di fase yang diminta.",
+   "Pilih botol, gambar rune untuk menyegel, lalu lihat apa yang terjadi pada peminumnya."
+  ]
+ },
+ {
   "slug": "sate-simulator-3d",
   "name": "Sate Simulator 3D",
   "category": "Memasak",
