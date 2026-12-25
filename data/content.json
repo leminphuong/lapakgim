@@ -1,6 +1,106 @@
 {
- "updatedAt": "2026-12-25T03:11:58.028Z",
+ "updatedAt": "2026-12-25T10:41:24.719Z",
  "games": [
+  {
+   "slug": "gaspol-ojol-driver",
+   "name": "Gaspol Ojol Driver",
+   "category": "Simulasi",
+   "image": "/img/games/gaspol-ojol-driver.webp",
+   "addedAt": "2026-12-25T10:41:24.719Z",
+   "play": "https://gaspolojoldriver.web.id/main/",
+   "developer": "",
+   "excerpt": "Main Gaspol Ojol Driver, game simulator ojol 3D di Jakarta. Ambil order, hadapi hujan dan razia, lalu ikuti ceritanya. Gratis langsung di browser."
+  },
+  {
+   "slug": "korean-train-simulator",
+   "name": "Korean Train Simulator",
+   "category": "Simulasi",
+   "image": "/img/games/korean-train-simulator.webp",
+   "addedAt": "2026-12-25T10:41:24.719Z",
+   "play": "https://korearail.pages.dev/",
+   "developer": "",
+   "excerpt": "Main Korean Train Simulator, game masinis kereta cepat 3D dari Seoul ke Busan. Atur tenaga dan rem, lalu berhenti tepat di tanda. Gratis di browser."
+  },
+  {
+   "slug": "madinatul-bayan",
+   "name": "Madinatul Bayan",
+   "category": "Asah Otak",
+   "image": "/img/games/madinatul-bayan.webp",
+   "addedAt": "2026-12-25T10:41:24.719Z",
+   "play": "https://nahwu.fadfad.my.id/main/",
+   "developer": "",
+   "excerpt": "Main Madinatul Bayan, game petualangan 3D untuk belajar Nahwu. Pulihkan harakat kota lewat 16 bab dan 7 jenis tantangan. Gratis di HP dan laptop."
+  },
+  {
+   "slug": "patty-lah",
+   "name": "Patty Lah! Burger Pasar Malam",
+   "category": "Memasak",
+   "image": "/img/games/patty-lah.webp",
+   "addedAt": "2026-12-25T10:41:24.719Z",
+   "play": "https://mhdafqqq-prog.github.io/patty-lah/",
+   "developer": "",
+   "excerpt": "Main Patty Lah, game jualan burger 3D di pasar malam Malaysia. Siapkan bahan, nyalakan panggangan, lalu buka trukmu. Gratis langsung di browser."
+  },
+  {
+   "slug": "cafe-grande",
+   "name": "Cafe Grande",
+   "category": "Simulasi",
+   "image": "/img/games/cafe-grande.webp",
+   "addedAt": "2026-12-25T10:41:24.719Z",
+   "play": "https://cafe-grande-production.up.railway.app/cafe-grande/",
+   "developer": "",
+   "excerpt": "Main Cafe Grande, game kafe 3D asal Malaysia. Buka kafe, kenal tetangga, dan cari resep Tok Wan. Main sendiri atau bareng teman, gratis di browser."
+  },
+  {
+   "slug": "denai-rimba",
+   "name": "Denai Rimba",
+   "category": "Simulasi",
+   "image": "/img/games/denai-rimba.webp",
+   "addedAt": "2026-12-25T10:41:24.719Z",
+   "play": "https://cafe-grande-production.up.railway.app/denai-rimba/",
+   "developer": "",
+   "excerpt": "Main Denai Rimba, game offroad 4x4 di hutan Malaysia. Terobos lumpur dan sungai, pakai winch, dan ajak teman konvoi. Gratis langsung di browser."
+  },
+  {
+   "slug": "badminton-legend",
+   "name": "Badminton Legend",
+   "category": "Olahraga",
+   "image": "/img/games/badminton-legend.webp",
+   "addedAt": "2026-12-25T10:41:24.719Z",
+   "play": "https://badminton.digitalgroup.id/",
+   "developer": "",
+   "excerpt": "Main Badminton Legend, game bulu tangkis 3D di browser. Buat atletmu, jalani mode karier, lalu lawan pemain lain secara online. Cek cara mulainya."
+  },
+  {
+   "slug": "warisan-gen-z",
+   "name": "Warisan Gen Z",
+   "category": "Simulasi",
+   "image": "/img/games/warisan-gen-z.webp",
+   "addedAt": "2026-12-25T10:41:24.719Z",
+   "play": "https://zencaster911.itch.io/warisan-gen-z",
+   "developer": "",
+   "excerpt": "Main Warisan Gen Z, game simulasi usaha kampung. Bangun warung, kos, sampai pecel lele di tanah Nenek dan mainkan 21 mini-game. Gratis di browser."
+  },
+  {
+   "slug": "tutup-pintunya",
+   "name": "Tutup Pintunya!",
+   "category": "Horor",
+   "image": "/img/games/tutup-pintunya.webp",
+   "addedAt": "2026-12-25T10:41:24.719Z",
+   "play": "https://tutup-pintunya.zehn-ir26.workers.dev/",
+   "developer": "",
+   "excerpt": "Main Tutup Pintunya, game horor lift 3D dengan kuntilanak, tuyul, dan sundel bolong. Tolong yang berlari, lalu tutup pintunya. Langsung di browser."
+  },
+  {
+   "slug": "bang-jago-ghost-catcher",
+   "name": "Bang Jago: Ghost Catcher",
+   "category": "Horor",
+   "image": "/img/games/bang-jago-ghost-catcher.webp",
+   "addedAt": "2026-12-25T10:41:24.719Z",
+   "play": "https://workhorselab.itch.io/bang-jago-ghost-catcher",
+   "developer": "Workhorse Lab",
+   "excerpt": "Main Bang Jago: Ghost Catcher, game horor komedi berburu tuyul, kuntilanak, dan genderuwo di rumah tua Bandung. Gratis di browser, tanpa download."
+  },
   {
    "slug": "zero-apex",
    "name": "Zero Apex",
