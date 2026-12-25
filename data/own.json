@@ -1,5 +1,25 @@
 [
  {
+  "slug": "steak-simulator-3d",
+  "name": "Steak Simulator 3D",
+  "category": "Memasak",
+  "image": "/img/games/steak-simulator-3d.webp",
+  "addedAt": "2026-12-25T03:18:00.000Z",
+  "play": "https://steak-simulator-3d.pages.dev/",
+  "embed": "https://steak-simulator-3d.pages.dev/",
+  "excerpt": "Main Steak Simulator 3D langsung di browser. Bumbui daging, panggang di wajan besi, siram mentega, dan atur kematangan rare sampai well done. 22 resep, gratis, tanpa download.",
+  "about": "Warung steak Kakek di Jalan Kenanga buka lagi. Bumbui daging, panaskan wajan besi, buat kerak yang cokelat, siram dengan mentega, bawang putih, dan rosemary, lalu angkat tepat di kematangan yang diminta pembeli.\n\nAda 22 resep, dari Sirloin Saus Lada Hitam, Steak Tempe Sambal Kecap, dan Tenderloin Rendang sampai Wagyu Bawang Jahe dan Tomahawk Jalan Kenanga. Panas di dalam daging dihitung lapis demi lapis, jadi warna irisannya persis seperti cara kamu memasaknya.\n\nCeritanya ada sepuluh bab. Delapan pelanggan tetap masing-masing menyimpan satu potongan resep Kakek, dan kalau lengkap, Ribeye Resep Kakek masuk ke menu.",
+  "how": [
+   "Ketuk panci tiga kali untuk memanggil pembeli. Tempo yang rata menambah tip.",
+   "Nyalakan api. Sambil menunggu wajan panas, taburkan garam dan bumbu di talenan, lalu tahan Pijat.",
+   "Tuang sedikit minyak, masukkan daging di suhu 176 sampai 226°, dan jangan digeser sampai keraknya cokelat.",
+   "Balik sekali. Ketuk untuk cara aman, atau tahan lalu lepas di garis hijau untuk melempar steak ke udara.",
+   "Masukkan mentega, bawang putih, dan rosemary, lalu tahan Siram.",
+   "Angkat sebelum sampai suhu pesanan, karena panasnya masih naik saat istirahat. Sambil menunggu, selesaikan sausnya.",
+   "Sajikan, tambahkan pelengkap, iris kalau diminta, lalu antar."
+  ]
+ },
+ {
   "slug": "goreng-telur-simulator-3d",
   "name": "Goreng Telur Simulator 3D",
   "category": "Memasak",
