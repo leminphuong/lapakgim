@@ -1,5 +1,25 @@
 [
  {
+  "slug": "goreng-telur-simulator-3d",
+  "name": "Goreng Telur Simulator 3D",
+  "category": "Memasak",
+  "image": "/img/games/goreng-telur-simulator-3d.webp",
+  "addedAt": "2026-12-25T02:30:00.000Z",
+  "play": "https://goreng-telur-simulator-3d.pages.dev/",
+  "embed": "https://goreng-telur-simulator-3d.pages.dev/",
+  "excerpt": "Main Goreng Telur Simulator 3D langsung di browser. Pecahkan telur, jaga panas wajan, balik di udara, dan layani penumpang di peron. 22 resep, gratis, tanpa download.",
+  "about": "Warung telur Ibu di peron Stasiun Randu buka lagi. Bunyikan lonceng, atur api dan minyak, pecahkan telur, balik di udara, lalu antar ke penumpang sebelum keretanya berangkat.\n\nAda 22 resep dari Indonesia, Taiwan, Jepang, dan Thailand: Telur Ceplok, Dadar Padang, Telur Barendo, Kerak Telor, Dan Bing, Tamagoyaki, Omurice, sampai Khai Jiao Ayam. Delapan pelanggan tetap masing-masing menyimpan satu halaman buku resep Ibu, dan kalau lengkap, Telur Ibu masuk ke menu.\n\nHati-hati di Peron 2: kereta lewat mengguncang wajan, Petok si ayam suka mencuri isian, dan balikan yang terlalu kuat bisa mendarat di kepala pembeli.",
+  "how": [
+   "Bunyikan lonceng peron tiga kali. Tempo yang rata menambah tip.",
+   "Untuk telur dadar, pecahkan telur ke mangkuk, masukkan bahan sesuai nota, lalu kocok sampai rata.",
+   "Tahan minyak sampai garis hijau, nyalakan api, dan tunggu jarum suhu masuk daerah hijau. Tiap resep punya suhunya sendiri.",
+   "Tahan Tuang untuk telur kocok. Untuk telur ceplok, tahan Ketuk dan lepas saat jarum di hijau.",
+   "Geser jari di dalam wajan untuk mengaduk atau mendorong telur dengan sodet. Kalau lengket, tekan Goyang.",
+   "Tahan Balik dan lepas di daerah hijau. Lebih kuat berarti dua atau tiga putaran, dan terlalu kuat berarti telurnya terbang.",
+   "Tekan Angkat saat warnanya pas, beri saus dan taburan, lalu antar."
+  ]
+ },
+ {
   "slug": "tahu-bulat-simulator",
   "name": "Tahu Bulat Simulator",
   "category": "Memasak",
