@@ -1,5 +1,26 @@
 [
  {
+  "slug": "mie-goreng-simulator-3d",
+  "name": "Mie Goreng Simulator 3D",
+  "category": "Memasak",
+  "image": "/img/games/mie-goreng-simulator-3d.webp",
+  "addedAt": "2026-12-25T13:50:00.000Z",
+  "play": "https://mie-goreng-simulator-3d.pages.dev/",
+  "embed": "https://mie-goreng-simulator-3d.pages.dev/",
+  "excerpt": "Main Mie Goreng Simulator 3D langsung di browser. Tumis bumbu, lempar wajan, tarik mie dengan sumpit, dan layani pembeli pasar malam. 26 resep, gratis, tanpa download.",
+  "about": "Mie Goreng Simulator 3D adalah game memasak gratis tentang gerobak mie di pasar malam. Kamu meneruskan gerobak Emak di bawah bianglala yang berhenti berputar: ketuk wajan untuk memanggil pembeli, atur api, tumis bumbu, lalu lempar dan tarik mienya sampai wangi.\n\nSetiap helai mie bergerak sendiri. Kaldunya bisa membuat mie terlalu basah, sausnya bisa menggumpal, dasarnya bisa gosong, dan setiap pembeli menilai masakanmu dari satu sampai lima bintang.\n\nAda 26 resep dari Jawa sampai Yokohama, 35 bahan, pasar tempat kamu menawar harga, album foto, tantangan harian, dan delapan belas pelanggan tetap. Ceritanya dibagi dalam dua babak: menyalakan lagi bianglala, lalu mencari tahu apa yang terjadi pada malam badai.\n\nMie goreng adalah mie yang ditumis di wajan panas dengan bumbu halus, telur, sayur, dan kecap manis. Asalnya dari tumisan mie yang dibawa perantau Tionghoa, lalu tiap daerah membuat versinya sendiri: mie Jawa yang manis, mie Aceh yang kaya rempah, sampai mie cakalang di Manado. Penjual keliling biasanya memukul wajan, tek-tek-tek, supaya orang tahu gerobaknya sudah dekat.",
+  "how": [
+   "Ketuk wajan tiga kali. Tempo yang rata menambah tip.",
+   "Nyalakan api, lalu masukkan bahan sesuai urutan di nota.",
+   "Kecap, saus, dan kaldu: tahan bahannya sampai jarum masuk ke daerah hijau.",
+   "Geser di dalam wajan untuk mengaduk. Sapu cepat ke atas untuk melempar. Tombol Tarik mengangkat mie dengan sumpit supaya bumbunya cepat rata.",
+   "Pamerkan jurusmu: ketuk talenan saat memotong, lempar wajan berturut-turut tepat waktu, dan tekan Gaya. Makin seru atraksinya, makin besar tip dan makin banyak pengikut.",
+   "Kaldu membuat mie cepat empuk, tapi harus menguap dulu sebelum disajikan. Kecuali pesannya nyemek.",
+   "Mie yang diam di dasar akan gosong. Terus aduk, atau kecilkan api.",
+   "Sajikan, tambahkan pelengkap yang diminta, lalu antar."
+  ]
+ },
+ {
   "slug": "alchemy-simulator-3d",
   "name": "Alchemy Simulator 3D",
   "category": "Simulasi",
