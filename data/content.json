@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-24T17:47:37.274Z",
+ "updatedAt": "2026-12-25T03:11:09.241Z",
  "games": [
+  {
+   "slug": "zero-apex",
+   "name": "Zero Apex",
+   "category": "Balapan",
+   "image": "/img/games/zero-apex.webp",
+   "addedAt": "2026-12-25T03:11:09.241Z",
+   "play": "https://zeroapex.pages.dev/",
+   "developer": "",
+   "excerpt": "Main Zero Apex, game balap touge 3D di jalan bukit Malaysia seperti Genting dan Cameron Highlands. Upgrade mobil, lawan teman. Gratis tanpa iklan."
+  },
+  {
+   "slug": "futsal-27",
+   "name": "Futsal 27",
+   "category": "Olahraga",
+   "image": "/img/games/futsal-27.webp",
+   "addedAt": "2026-12-25T03:11:09.241Z",
+   "play": "https://haqstudio.my.id/",
+   "developer": "",
+   "excerpt": "Futsal 27 adalah game futsal 3D lima lawan lima untuk Android, dari lapangan gang sampai arena nasional. Gratis, tanpa iklan. Cek cara main dan syarat HP."
+  },
+  {
+   "slug": "salip-palu",
+   "name": "Salip Palu",
+   "category": "Balapan",
+   "image": "/img/games/salip-palu.webp",
+   "addedAt": "2026-12-25T03:11:09.241Z",
+   "play": "https://salip-palu.pages.dev/",
+   "developer": "",
+   "excerpt": "Main Salip Palu, game motor 3D di jalan asli Kota Palu dari Emmy Saelan ke Pantai Talise. Salip mobil, hindari lampu merah. Gratis tanpa download."
+  },
   {
    "slug": "seram",
    "name": "Seram",
