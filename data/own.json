@@ -1,5 +1,42 @@
 [
  {
+  "slug": "takoyaki-abang-simulator-3d",
+  "name": "Takoyaki Abang Simulator 3D",
+  "category": "Memasak",
+  "image": "/img/games/takoyaki-abang-simulator-3d.webp",
+  "addedAt": "2026-12-26T07:31:00.000Z",
+  "play": "https://takoyaki-abang-simulator-3d.pages.dev/",
+  "embed": "https://takoyaki-abang-simulator-3d.pages.dev/",
+  "excerpt": "Main Takoyaki Abang Simulator 3D gratis di browser. Tuang adonan, putar bolanya sampai keemasan, lalu jualan dari gerobak kecil sampai istana takoyaki.",
+  "about": "Takoyaki Abang Simulator 3D adalah game simulasi jualan takoyaki kaki lima di Indonesia. Kamu memasak setiap bola sendiri: mengoles minyak, menuang adonan ke tiap lubang, memasukkan isian, memutarnya dengan tusuk, lalu memberi saus. Setiap bola punya suhu, bentuk, dan kematangan sendiri.\n\nAda 52 resep yang bisa dimasak, dari Takoyaki Original sampai Takoyaki Rendang, Sambal Matah, dan Mentai. 15 di antaranya resep rahasia yang terbuka dengan cara khusus. Kamu juga bisa menciptakan menu sendiri dan memberinya nama.\n\nSemakin malam, semakin aneh antreannya. Kuntilanak memesan mayo ekstra, Pocong minta dibungkus, dan uang di laci kadang berubah jadi daun. Cerita 15 bab mengungkap apa yang terjadi pada Kakek, dengan enam akhir yang ditentukan oleh pilihanmu.\n\nGame berjalan langsung di browser HP, tablet, dan komputer. Tidak perlu memasang aplikasi dan tidak perlu membuat akun. Setelah dibuka sekali, game bisa dimainkan tanpa internet.",
+  "how": [
+   "Baca pesanan pelanggan di sisi kiri layar.",
+   "Masak empat bola untuk satu porsi, lalu beri saus dan taburan sesuai pesanan.",
+   "Sajikan sebelum kesabarannya habis untuk mendapat uang dan tip.",
+   "Belanja bahan, beli alat, dan pindah ke lokasi yang lebih ramai.",
+   "Tutup lapak, lihat hasil hari itu, dan rencanakan besok."
+  ]
+ },
+ {
+  "slug": "seblak-abang-simulator-3d",
+  "name": "Seblak Abang Simulator 3D",
+  "category": "Memasak",
+  "image": "/img/games/seblak-abang-simulator-3d.webp",
+  "addedAt": "2026-12-26T07:30:00.000Z",
+  "play": "https://seblak-abang-simulator-3d.pages.dev/",
+  "embed": "https://seblak-abang-simulator-3d.pages.dev/",
+  "excerpt": "Main Seblak Abang Simulator 3D gratis di browser. Ulek kencur, atur api, lempar wajan, lalu besarkan gerobak Bandung sampai punya cabang. Ada 38 resep.",
+  "about": "Kamu mewarisi gerobak tua di sebuah gang di Bandung. Kompor menyala, kerupuk sudah direndam, dan pelanggan pertama sudah berdiri di depan. Masak seblaknya sendiri: tuang minyak, ulek kencur, atur api, masukkan bahan satu per satu, lalu lempar wajannya.\n\nSemua potongan bahan bergerak dengan fisika. Lempar terlalu keras dan sosis jatuh ke meja. Tuang kecap dari tinggi dan alirannya goyang. Api terlalu besar dan bumbu gosong. Pelanggan akan memberi tahu persis apa yang kurang.\n\nAda 38 resep, delapan tempat jualan, dan enam jurus yang mengikuti irama. Game ini gratis, langsung jalan di browser HP atau komputer, dan tidak perlu akun.",
+  "how": [
+   "Pesanan ada di atas: resep, level pedas, dan permintaan khusus.",
+   "Tahan botol untuk menuang. Ketuk bahan untuk memasukkannya.",
+   "Usap wajan untuk mengaduk dengan sutil.",
+   "Saat makanan melayang, geser jari untuk memindah wajan. Yang meleset benar-benar jatuh!",
+   "Hias dan sajikan. Makanan enak dibayar, gaya keren diberi tip.",
+   "Ketuk tombol Jurus saat memasak, pilih gayanya, lalu ketuk layar tepat ketika cincin kuning menutup. Makin pas iramanya, makin tinggi nilai gaya dan tipnya."
+  ]
+ },
+ {
   "slug": "es-teh-jumbo-simulator-3d",
   "name": "Es Teh Jumbo Simulator 3D",
   "category": "Memasak",
