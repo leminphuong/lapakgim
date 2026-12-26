@@ -1,5 +1,70 @@
 [
  {
+  "slug": "small-magic",
+  "name": "Small Magic",
+  "category": "Aksi",
+  "image": "/img/games/small-magic.webp",
+  "addedAt": "2026-12-26T04:30:00.000Z",
+  "play": "https://small-magic-webcam.pages.dev/id/",
+  "embed": "https://small-magic-webcam.pages.dev/id/",
+  "excerpt": "Main Small Magic langsung di browser. Angkat satu tangan ke webcam dan rapal sepuluh mantra: lempar petir, bekukan sungai, buka lubang hitam. Gratis, tanpa download.",
+  "about": "Small Magic adalah game sihir 3D gratis dari blendi yang dimainkan dengan tangan kosong. Game melihat satu tanganmu lewat webcam, lalu mengubah gerakannya menjadi mantra. Tempat bermainnya lembah Bellwater, lengkap dengan kota tepi sungai, bukit, dan pepohonan yang bisa kamu porak-porandakan.\n\nAda sepuluh mantra yang dirapal dengan tangan: Tombak Zeus, Ledakan, Zenit, Merah Menyala, Es, Tatapan, Singularitas, Tornado, Tebasan, dan Waktu. Tidak ada misi dan tidak ada batas waktu. Kalau semuanya sudah hancur, mantra Waktu mengembalikannya seperti semula.\n\nGambar kamera diproses di perangkatmu sendiri dan tidak dikirim ke mana pun. Tidak punya webcam? Pilih Main tanpa kamera, lalu pakai mouse dan keyboard, kontroler, atau layar sentuh.\n\nSmall Magic dibuat oleh blendi di Patch, dan ditampilkan di sini dengan izin pembuatnya.",
+  "how": [
+   "Letakkan komputer atau HP di meja, dengan kamera menghadapmu setinggi dada.",
+   "Duduk sekitar setengah sampai satu meter dari kamera. Kepala dan satu tangan yang terangkat harus terlihat.",
+   "Nyalakan lampu di depanmu, bukan di belakang.",
+   "Tekan Mulai dengan webcam, lalu izinkan kamera.",
+   "Tiru gerakan di kartu panduan mantra, satu per satu.",
+   "Tahan tiap isyarat sekitar setengah detik supaya terbaca.",
+   "Acungkan jempol dan tahan kalau ingin mengembalikan semuanya."
+  ],
+  "camera": true,
+  "developer": "blendi"
+ },
+ {
+  "slug": "tukang-jamu-simulator-3d",
+  "name": "Tukang Jamu Simulator 3D",
+  "category": "Memasak",
+  "image": "/img/games/tukang-jamu-simulator-3d.webp",
+  "addedAt": "2026-12-26T04:20:00.000Z",
+  "play": "https://tukang-jamu-simulator-3d.pages.dev/",
+  "embed": "https://tukang-jamu-simulator-3d.pages.dev/",
+  "excerpt": "Main Tukang Jamu Simulator 3D langsung di browser. Sangrai rempah, tumbuk di lumpang, rebus, lalu tuang tinggi-tinggi. 26 resep jamu, gratis, tanpa download.",
+  "about": "Tukang Jamu Simulator 3D adalah game gratis tentang penjual minuman herbal keliling. Kamu meneruskan bakul Eyang di Gang Melati: menyangrai beras dan rempah, menumbuk kunyit dan jahe di lumpang batu, lalu merebusnya di kuali tanah liat.\n\nSetiap butir beras, irisan kunyit, dan helai daun bergerak dengan fisika sendiri. Daun mengapung, kencur tenggelam, busa naik kalau apinya terlalu besar, dan warna jamu berubah sesuai bahan yang benar-benar kamu masukkan.\n\nPembeli datang dengan keluhan dan permintaan yang berbeda, dari manis sampai pahit sekali. Berjualanlah di gang, pasar, sekolah, alun-alun, dan pantai. Tiap tempat menyukai jamu yang berbeda.\n\nAda cerita sepuluh bab tentang Eyang dan delapan botol yang ia pinjamkan, pasar rempah yang bisa ditawar, kebun toga, tantangan harian, duel dengan teman, album foto, dan rekaman video untuk kejadian lucu.\n\nJamu adalah minuman herbal tradisional Indonesia dari rimpang, daun, kulit kayu, dan rempah. Budaya minum jamu masuk daftar Warisan Budaya Takbenda UNESCO pada tahun 2023. Yang paling dikenal adalah kunyit asam dan beras kencur, biasanya dijual keliling oleh penjual jamu gendong setiap pagi. Resep di game ini disederhanakan untuk bermain dan bukan saran kesehatan.",
+  "how": [
+   "Gerobak berjalan menyusuri gang. Ketuk Jamuuu! saat gelembung tepat di garis kuning untuk memanggil pembeli.",
+   "Isi kuali dengan air, lalu nyalakan apinya. Sambil menunggu panas, kerjakan yang lain.",
+   "Sangrai bahan yang diminta resep. Goyang wajannya supaya rata, angkat saat kuning kecokelatan.",
+   "Kunyit, jahe, dan bahan utuh lain diiris dulu di talenan. Ketuk Iris dengan irama tetap supaya jadi irisan koki.",
+   "Tumbuk di lumpang. Ketuk berirama lebih cepat daripada menahan tombol. Lalu pindahkan ke kuali.",
+   "Masukkan daun dan rempah utuh, tuang gula, asam, atau madu, lalu jaga suhunya di zona hijau. Kalau busanya naik, aduk.",
+   "Tuang lewat saringan sampai garis hijau, peras ampasnya, tambahkan pelengkap, lalu berikan.",
+   "Pembeli minum di depanmu. Kalau enak mereka tersenyum, kalau terlalu pahit, siap-siap kena sembur.",
+   "Goyangan sempurna berturut-turut membuat wajan berputar, salto, lalu menyala. Saat tombol Gaya menyala, lempar alatmu dan tangkap di garis hijau. Gaya menambah bayaran, meleset tidak mengurangi apa-apa."
+  ]
+ },
+ {
+  "slug": "indomie-simulator",
+  "name": "Indomie Simulator",
+  "category": "Memasak",
+  "image": "/img/games/indomie-simulator.webp",
+  "addedAt": "2026-12-26T04:10:00.000Z",
+  "play": "https://indomie-simulator.pages.dev/",
+  "embed": "https://indomie-simulator.pages.dev/",
+  "excerpt": "Main Indomie Simulator langsung di browser. Rebus mie, tiriskan, lempar wajan, dan layani pembeli warmindo sampai subuh. 18 racikan mie, gratis, tanpa download.",
+  "about": "Indomie Simulator adalah game memasak gratis tentang warmindo, warung mie yang buka sampai subuh di dekat kos-kosan. Kamu meneruskan warung Teh Euis: ketuk panci untuk memanggil pembeli, didihkan air, rebus mienya sampai pas, lalu racik bumbunya.\n\nSetiap helai mie bergerak sendiri. Kepingan keras melunak di air mendidih, busanya bisa luber, bumbunya bisa menggumpal, dan setiap pembeli menilai masakanmu dari satu sampai lima bintang.\n\nGame penggemar tidak resmi. Indomie adalah merek dagang PT Indofood CBP Sukses Makmur Tbk. Game ini tidak dibuat, disponsori, atau didukung oleh Indofood.\n\nWarmindo, singkatan dari warung makan Indomie, adalah warung kecil yang menjual mie instan dengan telur, kornet, sayur, dan minuman hangat. Banyak perantisnya datang dari Kuningan, Jawa Barat, dan membuka warung di dekat kampus. Buka sampai larut, harganya ramah, dan setiap penjual punya racikan sendiri.",
+  "how": [
+   "Ketuk panci tiga kali. Tempo yang rata menambah tip.",
+   "Tahan Air sampai jarumnya masuk daerah hijau, nyalakan api, lalu tunggu mendidih.",
+   "Masukkan mie. Kalau busanya naik, kecilkan api atau aduk supaya tidak luber.",
+   "Mie goreng: tiriskan, kibas airnya, masukkan ke wajan panas, lalu tuang bumbu.",
+   "Aduk, lalu lempar wajan. Tekan lagi tepat saat mie mendarat supaya lemparan berikutnya makin tinggi. Mie kuah langsung dituang ke mangkuk.",
+   "Tambahkan pelengkap yang diminta, lalu antar.",
+   "Sayur dan daging diiris di talenan. Ketuk dengan tempo rata untuk irisan sempurna. Tanpa ketukan, pisaunya jalan sendiri.",
+   "Sambil menunggu air mendidih, tekan Atraksi. Tekan lagi saat tombolnya menyala untuk menangkapnya. Pembeli yang terhibur memberi uang tambahan."
+  ]
+ },
+ {
   "slug": "mie-goreng-simulator-3d",
   "name": "Mie Goreng Simulator 3D",
   "category": "Memasak",
