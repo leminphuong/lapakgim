@@ -1,5 +1,23 @@
 [
  {
+  "slug": "es-teh-jumbo-simulator-3d",
+  "name": "Es Teh Jumbo Simulator 3D",
+  "category": "Memasak",
+  "image": "/img/games/es-teh-jumbo-simulator-3d.webp",
+  "addedAt": "2026-12-26T05:30:00.000Z",
+  "play": "https://es-teh-jumbo-simulator-3d.pages.dev/",
+  "embed": "https://es-teh-jumbo-simulator-3d.pages.dev/",
+  "excerpt": "Main Es Teh Jumbo Simulator 3D langsung di browser. Seduh teh, rebus boba, kocok shaker, lalu segel gelasnya. 36 resep minuman, gratis, tanpa download.",
+  "about": "Es Teh Jumbo Simulator 3D adalah game gratis tentang meracik minuman dan menjalankan kedai, dari gerobak kecil di Jakarta sampai cabang di Taipei, Bangkok, dan Tokyo.\n\nSetiap gelas dibuat dengan tanganmu sendiri. Cairan bergerak dan berlapis menurut beratnya, es dan boba jatuh dan bertumpuk, dan teh telang benar-benar berubah ungu saat bertemu jeruk nipis.\n\nAda 36 resep, 50 bahan dan topping, 17 pembeli dengan seleranya masing-masing, serta 16 gaya barista, dari memutar gelas dan melempar botol di meja sampai juggling ganda di panggung.\n\nKehabisan uang? Cuci gelas, tangkap boba, atau antar pesanan, lalu buka kedai lagi.\n\nEs teh jumbo adalah es teh manis dalam gelas besar yang dijual di pinggir jalan Indonesia. Murah, dingin, dan cukup untuk dibagi. Di game ini es teh jumbo bertemu bubble tea Taiwan, cha yen Thailand, dan matcha latte Jepang.",
+  "how": [
+   "Ketuk bahan mentah untuk menyeduh teh, merebus boba, memotong buah, atau mengocok krim.",
+   "Tahan bahan cair untuk menuang sampai zona hijau. Geser ke atas untuk tuang tinggi.",
+   "Ketuk es dan topping untuk menjatuhkannya, lalu aduk, kocok, atau biarkan berlapis.",
+   "Segel gelas, tusuk sedotan, tempel stiker, dan sajikan sebelum pembeli bosan.",
+   "Pakai uangnya untuk resep, alat, jurus barista, dan cabang di Taipei, Bangkok, dan Tokyo."
+  ]
+ },
+ {
   "slug": "small-magic",
   "name": "Small Magic",
   "category": "Aksi",
