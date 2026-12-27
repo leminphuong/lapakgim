@@ -1,6 +1,46 @@
 {
- "updatedAt": "2026-12-26T03:05:13.494Z",
+ "updatedAt": "2026-12-27T15:23:56.125Z",
  "games": [
+  {
+   "slug": "di-bawah-tenda",
+   "name": "Di Bawah Tenda",
+   "category": "Simulasi",
+   "image": "/img/games/di-bawah-tenda.webp",
+   "addedAt": "2026-12-27T15:23:56.125Z",
+   "play": "https://tenda.kimnopal.my.id/",
+   "developer": "",
+   "excerpt": "Di Bawah Tenda, game santai mengurus warung tenda pecel lele di pinggir jalan kampung. Upgrade warung dari buku catatan Bapak. Gratis di browser."
+  },
+  {
+   "slug": "geng",
+   "name": "GENG",
+   "category": "Balapan",
+   "image": "/img/games/geng.webp",
+   "addedAt": "2026-12-27T15:23:56.125Z",
+   "play": "https://geng-game.vercel.app/",
+   "developer": "",
+   "excerpt": "Main GENG, game balap malam 3D di jalan raya Malaysia. Pilih mobil, modifikasi, lalu balapan di 25 trek dari Kuala Lumpur sampai Penang. Gratis di browser."
+  },
+  {
+   "slug": "water-taxi",
+   "name": "Water Taxi",
+   "category": "Simulasi",
+   "image": "/img/games/water-taxi.webp",
+   "addedAt": "2026-12-27T15:23:56.125Z",
+   "play": "https://lordsayur.github.io/water-taxi-sim/",
+   "developer": "lordsayur",
+   "excerpt": "Main Water Taxi, game simulator taksi air 3D di Kampong Ayer, Brunei. Antar penumpang, memancing, balapan, dan modifikasi perahumu. Gratis di browser."
+  },
+  {
+   "slug": "puncak",
+   "name": "Puncak: Jelajah Nusantara",
+   "category": "Simulasi",
+   "image": "/img/games/puncak.webp",
+   "addedAt": "2026-12-27T15:23:56.125Z",
+   "play": "https://puncak.dhimas.dev/",
+   "developer": "",
+   "excerpt": "Main Puncak: Jelajah Nusantara, game mendaki gunung 3D di Lawu, Prau, dan Merbabu. Mendaki sendiri atau bareng teman, gratis langsung di browser."
+  },
   {
    "slug": "tukang-martabak",
    "name": "Tukang Martabak",
