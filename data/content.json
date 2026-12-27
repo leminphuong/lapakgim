@@ -1,6 +1,86 @@
 {
- "updatedAt": "2026-12-27T15:23:56.125Z",
+ "updatedAt": "2026-12-27T20:42:39.433Z",
  "games": [
+  {
+   "slug": "serbu-speedball",
+   "name": "Serbu Speedball",
+   "category": "Aksi",
+   "image": "/img/games/serbu-speedball.webp",
+   "addedAt": "2026-12-27T20:42:39.433Z",
+   "play": "https://serbu.jentera.games/",
+   "developer": "",
+   "excerpt": "Serbu Speedball, game paintball 3D 5 lawan 5 di browser. Rebut bendera atau habisi tim lawan, main lawan bot atau bareng teman. Gratis dimainkan."
+  },
+  {
+   "slug": "gocak",
+   "name": "Gocak: Balap Becak",
+   "category": "Balapan",
+   "image": "/img/games/gocak.webp",
+   "addedAt": "2026-12-27T20:42:39.433Z",
+   "play": "https://gocak.site/main/",
+   "developer": "",
+   "excerpt": "Main Gocak, game balap becak 3D buatan Indonesia. Miring di tikungan, lempar kelapa, dan rebut piala di empat sirkuit. Gratis langsung di browser."
+  },
+  {
+   "slug": "sukan-kampung",
+   "name": "Sukan Kampung",
+   "category": "Olahraga",
+   "image": "/img/games/sukan-kampung.webp",
+   "addedAt": "2026-12-27T20:42:39.433Z",
+   "play": "https://sukan.jentera.games/",
+   "developer": "",
+   "excerpt": "Sukan Kampung, kumpulan 18 permainan kampung Malaysia: bola, sepak takraw, tarik tambang, congkak, gasing, dan kelereng. Gratis di browser."
+  },
+  {
+   "slug": "ronda-kl",
+   "name": "Ronda KL",
+   "category": "Simulasi",
+   "image": "/img/games/ronda-kl.webp",
+   "addedAt": "2026-12-27T20:42:39.433Z",
+   "play": "https://rondakl.jentera.games/",
+   "developer": "",
+   "excerpt": "Main Ronda KL, game sepeda 3D keliling Kuala Lumpur. Kumpulkan cap di 49 tempat terkenal, cari lokasi tersembunyi, dan balapan. Gratis di browser."
+  },
+  {
+   "slug": "hikayat",
+   "name": "Hikayat: Warriors of Nusantara",
+   "category": "Aksi",
+   "image": "/img/games/hikayat.webp",
+   "addedAt": "2026-12-27T20:42:39.433Z",
+   "play": "https://hikayat.jentera.games/",
+   "developer": "",
+   "excerpt": "Hikayat: Warriors of Nusantara, game pertarungan silat 3D dengan 10 pendekar dan 6 arena. Main lawan komputer, gratis di browser tanpa download."
+  },
+  {
+   "slug": "nasi-katok-rush",
+   "name": "Nasi Katok Rush",
+   "category": "Memasak",
+   "image": "/img/games/nasi-katok-rush.webp",
+   "addedAt": "2026-12-27T20:42:39.433Z",
+   "play": "https://nasikatokrush.izira.xyz/",
+   "developer": "",
+   "excerpt": "Main Nasi Katok Rush, game masak cepat: goreng ayam, isi nasi, pilih sambal, lalu bungkus sesuai pesanan pembeli. Gratis langsung di browser."
+  },
+  {
+   "slug": "dr-lim-boleh-bah",
+   "name": "Dr. Lim: Boleh Bah!",
+   "category": "Simulasi",
+   "image": "/img/games/dr-lim-boleh-bah.webp",
+   "addedAt": "2026-12-27T20:42:39.433Z",
+   "play": "https://drlimbolehbah.ariefakmal.app/",
+   "developer": "",
+   "excerpt": "Main Dr. Lim: Boleh Bah!, game cerita 3D tentang dokter kota yang bertugas di klinik kayu pedalaman Sabah. Gratis tanpa iklan, langsung di browser."
+  },
+  {
+   "slug": "pramudi",
+   "name": "Pramudi",
+   "category": "Simulasi",
+   "image": "/img/games/pramudi.webp",
+   "addedAt": "2026-12-27T20:42:39.433Z",
+   "play": "https://pramudi-transjakarta.vercel.app/",
+   "developer": "",
+   "excerpt": "Pramudi, game simulator bus 3D buatan fans dengan rute dan halte Jakarta. Pilih 14 koridor, atur cuaca, atau coba Mode Chaos. Gratis di browser."
+  },
   {
    "slug": "di-bawah-tenda",
    "name": "Di Bawah Tenda",
