@@ -1,6 +1,46 @@
 {
- "updatedAt": "2026-12-28T08:20:51.988Z",
+ "updatedAt": "2026-12-28T20:05:50.620Z",
  "games": [
+  {
+   "slug": "abang-zul",
+   "name": "Abang Zul",
+   "category": "Simulasi",
+   "image": "/img/games/abang-zul.webp",
+   "addedAt": "2026-12-28T20:05:50.620Z",
+   "play": "https://abangzulppk.ariefakmal.app/",
+   "developer": "",
+   "excerpt": "Main Abang Zul, game 3D jadi petugas perawatan di rumah sakit Malaysia. Dorong kursi roda, antar obat, dan ikuti dramanya. Gratis di browser."
+  },
+  {
+   "slug": "pengarah-ipt",
+   "name": "Pengarah IPT",
+   "category": "Simulasi",
+   "image": "/img/games/pengarah-ipt.webp",
+   "addedAt": "2026-12-28T20:05:50.620Z",
+   "play": "https://pengarahipt.pages.dev/",
+   "developer": "",
+   "excerpt": "Main Pengarah IPT, game simulasi kelola universitas di Malaysia. Bangun kampus, atur keuangan, dan kejar bintang 5. Gratis di browser."
+  },
+  {
+   "slug": "ronda-sabah",
+   "name": "Ronda Sabah",
+   "category": "Balapan",
+   "image": "/img/games/ronda-sabah.webp",
+   "addedAt": "2026-12-28T20:05:50.620Z",
+   "play": "https://rondasabah.andilabs.my/",
+   "developer": "",
+   "excerpt": "Main Ronda Sabah, game 3D di jalan asli Kota Kinabalu dan Sandakan. Kemudikan Myvi atau terbang jadi naga penyembur api. Gratis di browser."
+  },
+  {
+   "slug": "kejar-setoran",
+   "name": "Kejar Setoran",
+   "category": "Balapan",
+   "image": "/img/games/kejar-setoran.webp",
+   "addedAt": "2026-12-28T20:05:50.620Z",
+   "play": "https://insyntive.com/kejarsetoran/",
+   "developer": "",
+   "excerpt": "Main Kejar Setoran, game bus 3D di Pantura, Lintas Sumatra, dan Trans Sulawesi. Rebut penumpang dan bunyikan telolet. Gratis di browser."
+  },
   {
    "slug": "build-it-kuala-lumpur",
    "name": "Build It: Kuala Lumpur",
@@ -30,6 +70,16 @@
    "play": "https://ronda-batu-pahat.vercel.app/",
    "developer": "",
    "excerpt": "Main Ronda Batu Pahat, game mobil 3D open world di jalan asli Batu Pahat, Malaysia. Ada 32 kendaraan, balapan sirkuit, dan drag. Gratis di browser."
+  },
+  {
+   "slug": "tanggal-tua-simulator",
+   "name": "Tanggal Tua Simulator",
+   "category": "Simulasi",
+   "image": "/img/games/tanggal-tua-simulator.webp",
+   "addedAt": "2026-12-28T20:05:50.620Z",
+   "play": "https://game.kliimora.id/main/tanggal-tua-simulator/",
+   "developer": "",
+   "excerpt": "Main Tanggal Tua Simulator, game simulasi karyawan perantau: atur gaji, bayar kos, cari sampingan, dan bangun rumah. Gratis di browser, untuk 18+."
   },
   {
    "slug": "berkasnya-pak",
