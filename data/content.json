@@ -1,6 +1,96 @@
 {
- "updatedAt": "2026-12-27T20:42:39.433Z",
+ "updatedAt": "2026-12-28T08:20:51.988Z",
  "games": [
+  {
+   "slug": "build-it-kuala-lumpur",
+   "name": "Build It: Kuala Lumpur",
+   "category": "Simulasi",
+   "image": "/img/games/build-it-kuala-lumpur.webp",
+   "addedAt": "2026-12-28T08:20:51.988Z",
+   "play": "https://build.kore.my/",
+   "developer": "",
+   "excerpt": "Main Build It Kuala Lumpur, game konstruksi 3D di Malaysia. Rancang rumah, kembangkan perusahaan, atau bangun kampung bareng teman. Gratis di browser."
+  },
+  {
+   "slug": "mistik-kebangkitan-nusantara",
+   "name": "MISTIK 4.0: Kebangkitan Nusantara",
+   "category": "Horor",
+   "image": "/img/games/mistik-kebangkitan-nusantara.webp",
+   "addedAt": "2026-12-28T08:20:51.988Z",
+   "play": "https://naufal12.itch.io/mistik-40-kebangkitan-nusantara",
+   "developer": "naufal12",
+   "excerpt": "Main MISTIK 4.0 Kebangkitan Nusantara, game pertarungan 3D dengan Pontianak, Pocong, Genderuwo, dan Toyol. Bisa berdua. Gratis di browser."
+  },
+  {
+   "slug": "ronda-batu-pahat",
+   "name": "Ronda Batu Pahat",
+   "category": "Balapan",
+   "image": "/img/games/ronda-batu-pahat.webp",
+   "addedAt": "2026-12-28T08:20:51.988Z",
+   "play": "https://ronda-batu-pahat.vercel.app/",
+   "developer": "",
+   "excerpt": "Main Ronda Batu Pahat, game mobil 3D open world di jalan asli Batu Pahat, Malaysia. Ada 32 kendaraan, balapan sirkuit, dan drag. Gratis di browser."
+  },
+  {
+   "slug": "berkasnya-pak",
+   "name": "Berkasnya, Pak!",
+   "category": "Simulasi",
+   "image": "/img/games/berkasnya-pak.webp",
+   "addedAt": "2026-12-28T08:20:51.988Z",
+   "play": "https://berkasnya-pak.netlify.app/",
+   "developer": "",
+   "excerpt": "Main Berkasnya, Pak!, game simulator petugas loket kelurahan 3D. Periksa KTP dan KK, beri stempel, dan temukan lima ending. Gratis di browser."
+  },
+  {
+   "slug": "dokter-life-simulator",
+   "name": "Dokter Life Simulator",
+   "category": "Simulasi",
+   "image": "/img/games/dokter-life-simulator.webp",
+   "addedAt": "2026-12-28T08:20:51.988Z",
+   "play": "https://doktersim.umeds.id/main/index.html",
+   "developer": "",
+   "excerpt": "Dokter Life Simulator, game simulasi jadi koas di rumah sakit Indonesia. Jaga IGD, tangani pasien, lalu jalani hidup di Kampung Kenanga. Gratis."
+  },
+  {
+   "slug": "town-hustle",
+   "name": "Town Hustle",
+   "category": "Simulasi",
+   "image": "/img/games/town-hustle.webp",
+   "addedAt": "2026-12-28T08:20:51.988Z",
+   "play": "https://town-hustle.netlify.app/",
+   "developer": "",
+   "excerpt": "Main Town Hustle, game simulasi 3D kerja paruh waktu di Tokyo. Jadi kasir, barista, sopir taksi, sampai staf sushi. Gratis di browser HP dan PC."
+  },
+  {
+   "slug": "dunia-ria",
+   "name": "Dunia Ria",
+   "category": "Simulasi",
+   "image": "/img/games/dunia-ria.webp",
+   "addedAt": "2026-12-28T08:20:51.988Z",
+   "play": "https://duniaria.my/",
+   "developer": "",
+   "excerpt": "Main Dunia Ria, game taman hiburan 3D buatan Malaysia. Jelajahi 4 taman, coba 42 permainan, dan ajak teman bermain bareng. Gratis di browser."
+  },
+  {
+   "slug": "semarang-quest",
+   "name": "Semarang Quest",
+   "category": "Simulasi",
+   "image": "/img/games/semarang-quest.webp",
+   "addedAt": "2026-12-28T08:20:51.988Z",
+   "play": "https://semarangquest.web.id/",
+   "developer": "",
+   "excerpt": "Main Semarang Quest, game motor 3D keliling Semarang. Kumpulkan cap dari Lawang Sewu sampai Pantai Marina dan kejar skor. Gratis di browser."
+  },
+  {
+   "slug": "kejar-hak-anda",
+   "name": "Kejar HAK Anda",
+   "category": "Aksi",
+   "image": "/img/games/kejar-hak-anda.webp",
+   "addedAt": "2026-12-28T08:20:51.988Z",
+   "play": "https://gamehive.app/play?g=kejar-hak-anda",
+   "developer": "",
+   "excerpt": "Main Kejar HAK Anda, game lari 3D ala endless runner. Pilih mengejar atau kabur, hindari rintangan, dan kumpulkan ringgit. Gratis di browser."
+  },
   {
    "slug": "serbu-speedball",
    "name": "Serbu Speedball",
