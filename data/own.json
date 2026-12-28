@@ -1,5 +1,23 @@
 [
  {
+  "slug": "tumbuk-mochi-simulator-3d",
+  "name": "Tumbuk Mochi Simulator 3D",
+  "category": "Memasak",
+  "image": "/img/games/tumbuk-mochi-simulator-3d.webp",
+  "addedAt": "2026-12-28T09:31:00.000Z",
+  "play": "https://tumbuk-mochi-simulator-3d.pages.dev/",
+  "embed": "https://tumbuk-mochi-simulator-3d.pages.dev/",
+  "excerpt": "Tumbuk mochi bersama Oyen si kucing oranye! Ikuti irama, jangan kena cakarnya, lalu isi dan sajikan 16 resep mochi. Game 3D gratis di browser HP.",
+  "about": "Tumbuk Mochi Simulator 3D adalah game gratis tentang membuat mochi bersama Oyen, kucing oranye yang membalik adonan di antara tumbukanmu.\n\nSetiap pesanan dimulai dari ketan yang dikukus. Kamu menumbuknya mengikuti irama sampai butir nasi hilang dan adonan menjadi halus dan lengket. Oyen membalik adonan dengan cakarnya, jadi tahan palumu saat ikon cakar lewat. Kadang dia mengantuk, menjilati cakar, atau melihat kupu-kupu, dan kamu harus memanggilnya.\n\nSetelah itu kamu memilih isian, mencubit adonan sebesar lingkaran, menggulingkannya di taburan, dan memberi hiasan. Ada 16 resep, dari moci Sukabumi, daifuku, dan mochi klepon sampai mochi kacang Taiwan dan mochi mangga Thailand.\n\nPelanggannya 13 hewan dengan mochi kesukaan masing-masing. Koinnya bisa dipakai untuk palu, lesung, kukusan, 8 kostum Oyen, dan hiasan lapak.\n\nIngin yang lebih cepat? Coba Festival 60 detik. Iramanya makin lama makin kencang, dan kamu bisa mengejar rekormu sendiri.",
+  "how": [
+   "Angkat ketan dari kukusan saat jarum ada di zona hijau.",
+   "Pilih bubuk warna untuk adonan. Kartu pesanan menunjukkan bahannya.",
+   "Ikon palu: ketuk Tumbuk. Ikon air: ketuk Air. Ikon cakar: lepas tangan, Oyen sedang membalik adonan.",
+   "Kalau Oyen melamun, ketuk dia supaya kembali bekerja.",
+   "Isi, cubit, gulingkan, hias, lalu sajikan. Pakai koinnya untuk resep dan alat baru."
+  ]
+ },
+ {
   "slug": "rimba-jejak-malaysia",
   "name": "RIMBA: Jejak Malaysia",
   "category": "Simulasi",
