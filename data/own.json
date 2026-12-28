@@ -1,5 +1,25 @@
 [
  {
+  "slug": "rimba-jejak-malaysia",
+  "name": "RIMBA: Jejak Malaysia",
+  "category": "Simulasi",
+  "image": "/img/games/rimba-jejak-malaysia.webp",
+  "addedAt": "2026-12-28T02:40:00.000Z",
+  "play": "https://rimbajejakmalaysia.pages.dev/",
+  "developer": "Mokyen",
+  "excerpt": "RIMBA: Jejak Malaysia adalah game mendaki 3D gratis di browser. Buat pendakimu, kemas ransel, dan taklukkan 22 gunung dari Bukit Broga sampai Kinabalu.",
+  "about": "RIMBA: Jejak Malaysia adalah game simulasi mendaki gunung di hutan hujan Malaysia. Kamu membuat pendaki sendiri, memilih isi ransel, lalu mengikuti penanda merah putih dari pintu rimba sampai ke puncak.\n\nAda 22 jalur pendakian yang bentuknya terinspirasi dari gunung sungguhan, dari Bukit Broga setinggi 400 meter sampai Gunung Kinabalu setinggi 4.095 meter. Jalur dibuka satu per satu: selesaikan satu gunung untuk membuka gunung berikutnya.\n\nPerjalanannya perlu perhitungan. Jaga stamina, air, tenaga, dan suhu badan, rawat luka, dan nyalakan api unggun untuk merebus air sungai. Ular, beruang, gajah, dan harimau bisa muncul di jalur. BigFoot dan pocong juga ada, tapi kamu bisa memilih mendaki tanpa jumpscare.\n\nGame ini bisa dimainkan di komputer dan HP, dengan layar HP mendatar. Bahasanya Melayu, Inggris, Mandarin, dan Tamil. Belum ada bahasa Indonesia, tetapi bahasa Melayunya cukup mudah diikuti. Main tidak perlu akun; akun hanya untuk menyimpan kemajuan di server.\n\nGame dibuka di situs resminya, satu-satunya tempat resmi menurut pengembangnya. Gambar di halaman ini adalah ilustrasi buatan Simulator, bukan tangkapan layar dari game.",
+  "how": [
+   "Pilih bahasa, buat pendakimu, lalu tekan \"Mula mendaki\" dan pilih Bukit Broga.",
+   "Baca tugas wajibnya. Puncak baru bisa ditaklukkan setelah semua tugas wajib selesai.",
+   "Kemas ransel. Berat awalnya paling banyak 12 kg, jadi bawa yang benar-benar perlu.",
+   "Ikuti penanda merah putih dan segitiga kuning di kompas menuju pos berikutnya. Wajik jingga menunjukkan tugas.",
+   "Berhenti atau berjalan di tanah datar untuk memulihkan stamina. Setiap pos menyimpan kemajuanmu.",
+   "Komputer: WASD untuk berjalan, mouse untuk melihat, Shift untuk lari kecil, Spasi untuk melompat, X untuk jongkok, E untuk memakai, dan M untuk peta.",
+   "HP: seret di sisi kiri untuk berjalan dan di sisi kanan untuk melihat. Dorong joystick ke atas sampai ikon kunci untuk berjalan terus."
+  ]
+ },
+ {
   "slug": "takoyaki-abang-simulator-3d",
   "name": "Takoyaki Abang Simulator 3D",
   "category": "Memasak",
