@@ -1,5 +1,25 @@
 [
  {
+  "slug": "eat-the-earth",
+  "name": "Eat the Earth",
+  "category": "Simulasi",
+  "image": "/img/games/eat-the-earth.webp",
+  "addedAt": "2026-12-29T04:00:00.000Z",
+  "play": "https://patch.gg/play/jakey/eat-the-earth",
+  "developer": "jakey",
+  "excerpt": "Eat the Earth adalah game 3D gratis di browser karya jakey. Alien mengubah Bumi menjadi kue, dan kamu memakannya mulai dari mobil tetangga sampai samudra.",
+  "about": "Pesta ulang tahunmu terganggu ketika piring terbang datang dan dua alien mengubah seluruh Bumi menjadi kue. Syarat mereka cuma satu: habiskan Bumi, atau kamu yang dimakan.\n\nKamu mulai di Sycamore Lane dengan garpu kecil dan mobil tetangga yang ternyata berisi red velvet. Setiap suapan membuat tubuhmu makin besar. Awalnya kamu harus menempel ke mobil, lalu bisa melihat atap rumah dari atas, sampai akhirnya sanggup menyendok Samudra Pasifik.\n\nKalori yang terkumpul membuka alat makan baru. Totalnya 15 alat, misalnya sendok makan, pemotong pizza, dan cetakan kue bintang. Ada juga 20 rasa untuk dicari dan poin untuk memperkuat rahang atau mempercepat tangan. Bumi bisa dihabiskan sendirian atau bersama paling banyak tiga teman lewat Co-op.\n\nVersi resminya punya 11 bahasa, termasuk Inggris, tetapi belum ada bahasa Indonesia. Main tidak perlu akun. Grafiknya cukup berat dan pemuatan pertama bisa agak lama, jadi komputer lebih disarankan. Game tetap bisa dibuka di HP dengan kontrol sentuh.\n\nEat the Earth dibuat oleh jakey. Tombol main membuka versi aslinya di Patch. Gambar di halaman ini adalah ilustrasi buatan Simulator, bukan tangkapan layar dari game.",
+  "how": [
+   "Tekan \"Play\" untuk menonton adegan pembuka. Tekan Esc kalau mau langsung ke jalan.",
+   "Dekati mobil merah, arahkan titik di tengah layar, lalu klik untuk menyendok.",
+   "Tahan tombol mouse untuk mengambil potongan yang lebih tebal, atau tahan E untuk makan terus.",
+   "Setelah suapan pertama, tekan U dan pakai poin pertamamu. Rahang yang kuat mengambil potongan lebih lebar, tangan yang cepat memperpendek jeda.",
+   "Kumpulkan 25.000 kalori untuk membuka sendok makan. Ganti alat dengan Q.",
+   "Komputer: WASD untuk berjalan, mouse untuk melihat, Shift untuk lari, Spasi untuk melompat, dan C untuk jongkok.",
+   "HP: sisi kiri layar untuk berjalan, sisi kanan untuk melihat, dan ketuk untuk menyendok."
+  ]
+ },
+ {
   "slug": "tumbuk-mochi-simulator-3d",
   "name": "Tumbuk Mochi Simulator 3D",
   "category": "Memasak",
